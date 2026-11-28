@@ -6508,6 +6508,11 @@ local specialModList = {
 		mod("JewelData", "LIST", { key = "conqueredBy", value = { id = num, conqueror = conquerorList[name:lower()] } })
 	} end,
 	["passives in radius are conquered by the (%D+)"] = { },
+	-- Hidden per-socket value that decides conquered notables, only available from character import
+	["the socket%-seed is (%-?%d+) %(socket (%d+)%)"] = function(num, _, socket) return {
+		mod("JewelData", "LIST", { key = "timelessBreak", value = { value = num, socket = tonumber(socket) } })
+	} end,
+	["one conquered notable passive skill becomes (.+)"] = function(_, name) return { mod("ConqueredNotableOverride", "LIST", name) } end,
 	["historic"] = { },
 	-- Display-only modifiers
 	["extra gore"] = { },

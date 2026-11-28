@@ -462,6 +462,20 @@ function PassiveTreeClass:PassiveTree(treeVersion)
 
 		self:ProcessStats(node)
 	end
+	-- Conquered notables are rolled from each version's weighted notables in table order
+	self.legion.conquestPools = { }
+	for _, node in ipairs(self.legion.nodes) do
+		if node.type == "Notable" and node.weight > 0 then
+			self.legion.conquestPools[node.version] = self.legion.conquestPools[node.version] or { }
+			t_insert(self.legion.conquestPools[node.version], node)
+		end
+	end
+	self.legion.overridesByName = { }
+	for _, node in ipairs(self.legion.overrides) do
+		node.type = "Notable"
+		self:ProcessStats(node)
+		self.legion.overridesByName[node.dn:lower()] = node
+	end
 	return self
 end
 

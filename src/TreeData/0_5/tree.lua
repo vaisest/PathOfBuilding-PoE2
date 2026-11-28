@@ -1,5 +1,95 @@
 return {
 	assets={
+		AbyssAlternateTreeLineConnectorActive={
+			[1]="AbyssAlternateTree_orbit_intermediateactive0.png"
+		},
+		AbyssAlternateTreeLineConnectorIntermediate={
+			[1]="AbyssAlternateTree_orbit_intermediate0.png"
+		},
+		AbyssAlternateTreeLineConnectorNormal={
+			[1]="AbyssAlternateTree_orbit_normal0.png"
+		},
+		AbyssAlternateTreeOrbit1Active={
+			[1]="AbyssAlternateTree_orbit_intermediateactive9.png"
+		},
+		AbyssAlternateTreeOrbit1Intermediate={
+			[1]="AbyssAlternateTree_orbit_intermediate9.png"
+		},
+		AbyssAlternateTreeOrbit1Normal={
+			[1]="AbyssAlternateTree_orbit_normal9.png"
+		},
+		AbyssAlternateTreeOrbit2Active={
+			[1]="AbyssAlternateTree_orbit_intermediateactive8.png"
+		},
+		AbyssAlternateTreeOrbit2Intermediate={
+			[1]="AbyssAlternateTree_orbit_intermediate8.png"
+		},
+		AbyssAlternateTreeOrbit2Normal={
+			[1]="AbyssAlternateTree_orbit_normal8.png"
+		},
+		AbyssAlternateTreeOrbit3Active={
+			[1]="AbyssAlternateTree_orbit_intermediateactive6.png"
+		},
+		AbyssAlternateTreeOrbit3Intermediate={
+			[1]="AbyssAlternateTree_orbit_intermediate6.png"
+		},
+		AbyssAlternateTreeOrbit3Normal={
+			[1]="AbyssAlternateTree_orbit_normal6.png"
+		},
+		AbyssAlternateTreeOrbit4Active={
+			[1]="AbyssAlternateTree_orbit_intermediateactive5.png"
+		},
+		AbyssAlternateTreeOrbit4Intermediate={
+			[1]="AbyssAlternateTree_orbit_intermediate5.png"
+		},
+		AbyssAlternateTreeOrbit4Normal={
+			[1]="AbyssAlternateTree_orbit_normal5.png"
+		},
+		AbyssAlternateTreeOrbit5Active={
+			[1]="AbyssAlternateTree_orbit_intermediateactive4.png"
+		},
+		AbyssAlternateTreeOrbit5Intermediate={
+			[1]="AbyssAlternateTree_orbit_intermediate4.png"
+		},
+		AbyssAlternateTreeOrbit5Normal={
+			[1]="AbyssAlternateTree_orbit_normal4.png"
+		},
+		AbyssAlternateTreeOrbit6Active={
+			[1]="AbyssAlternateTree_orbit_intermediateactive3.png"
+		},
+		AbyssAlternateTreeOrbit6Intermediate={
+			[1]="AbyssAlternateTree_orbit_intermediate3.png"
+		},
+		AbyssAlternateTreeOrbit6Normal={
+			[1]="AbyssAlternateTree_orbit_normal3.png"
+		},
+		AbyssAlternateTreeOrbit7Active={
+			[1]="AbyssAlternateTree_orbit_intermediateactive7.png"
+		},
+		AbyssAlternateTreeOrbit7Intermediate={
+			[1]="AbyssAlternateTree_orbit_intermediate7.png"
+		},
+		AbyssAlternateTreeOrbit7Normal={
+			[1]="AbyssAlternateTree_orbit_normal7.png"
+		},
+		AbyssAlternateTreeOrbit8Active={
+			[1]="AbyssAlternateTree_orbit_intermediateactive2.png"
+		},
+		AbyssAlternateTreeOrbit8Intermediate={
+			[1]="AbyssAlternateTree_orbit_intermediate2.png"
+		},
+		AbyssAlternateTreeOrbit8Normal={
+			[1]="AbyssAlternateTree_orbit_normal2.png"
+		},
+		AbyssAlternateTreeOrbit9Active={
+			[1]="AbyssAlternateTree_orbit_intermediateactive1.png"
+		},
+		AbyssAlternateTreeOrbit9Intermediate={
+			[1]="AbyssAlternateTree_orbit_intermediate1.png"
+		},
+		AbyssAlternateTreeOrbit9Normal={
+			[1]="AbyssAlternateTree_orbit_normal1.png"
+		},
 		CharacterAscendancyLineConnectorActive={
 			[1]="CharacterAscendancy_orbit_intermediateactive0.png"
 		},
@@ -1346,14 +1436,14 @@ return {
 		orbitRadii={
 			[1]=0,
 			[2]=82,
-			[3]=162,
-			[4]=335,
-			[5]=493,
-			[6]=662,
-			[7]=846,
-			[8]=251,
-			[9]=1080,
-			[10]=1322
+			[3]=164,
+			[4]=334,
+			[5]=488,
+			[6]=657,
+			[7]=839,
+			[8]=250,
+			[9]=1076,
+			[10]=1320
 		},
 		skillsPerOrbit={
 			[1]=1,
@@ -1432,91 +1522,133 @@ return {
 			}
 		},
 		["group-background_112_112_BC7.dds.zst"]={
-			PSSkillFrame={
-				[1]=0,
-				[2]=0,
-				[3]=102,
-				[4]=102,
-				[5]=6
-			},
-			PSSkillFrameActive={
-				[1]=0,
-				[2]=0,
-				[3]=102,
-				[4]=102,
-				[5]=4
-			},
-			PSSkillFrameHighlighted={
-				[1]=0,
-				[2]=0,
-				[3]=102,
-				[4]=102,
-				[5]=5
-			},
-			["art/textures/interface/2d/2dart/uiimages/ingame/oraclepassiveskillscreenpassiveframeactive.dds"]={
+			AbyssNormalFrameAllocated={
 				[1]=0,
 				[2]=0,
 				[3]=102,
 				[4]=102,
 				[5]=1
 			},
-			["art/textures/interface/2d/2dart/uiimages/ingame/oraclepassiveskillscreenpassiveframecanallocate.dds"]={
+			AbyssNormalFrameCanAllocate={
 				[1]=0,
 				[2]=0,
 				[3]=102,
 				[4]=102,
 				[5]=2
 			},
-			["art/textures/interface/2d/2dart/uiimages/ingame/oraclepassiveskillscreenpassiveframenormal.dds"]={
+			AbyssNormalFrameUnallocated={
 				[1]=0,
 				[2]=0,
 				[3]=102,
 				[4]=102,
 				[5]=3
+			},
+			PSSkillFrame={
+				[1]=0,
+				[2]=0,
+				[3]=102,
+				[4]=102,
+				[5]=9
+			},
+			PSSkillFrameActive={
+				[1]=0,
+				[2]=0,
+				[3]=102,
+				[4]=102,
+				[5]=7
+			},
+			PSSkillFrameHighlighted={
+				[1]=0,
+				[2]=0,
+				[3]=102,
+				[4]=102,
+				[5]=8
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/oraclepassiveskillscreenpassiveframeactive.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=102,
+				[4]=102,
+				[5]=4
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/oraclepassiveskillscreenpassiveframecanallocate.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=102,
+				[4]=102,
+				[5]=5
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/oraclepassiveskillscreenpassiveframenormal.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=102,
+				[4]=102,
+				[5]=6
 			}
 		},
 		["group-background_160_164_BC7.dds.zst"]={
+			AbyssNotableFrameAllocated={
+				[1]=0,
+				[2]=0,
+				[3]=151,
+				[4]=152,
+				[5]=4
+			},
+			AbyssNotableFrameCanAllocate={
+				[1]=0,
+				[2]=0,
+				[3]=151,
+				[4]=152,
+				[5]=5
+			},
+			AbyssNotableFrameUnallocated={
+				[1]=0,
+				[2]=0,
+				[3]=151,
+				[4]=152,
+				[5]=6
+			},
 			JewelFrameAllocated={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=16
+				[5]=19
 			},
 			JewelFrameCanAllocate={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=17
+				[5]=20
 			},
 			JewelFrameUnallocated={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=18
+				[5]=21
 			},
 			NotableFrameAllocated={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=13
+				[5]=16
 			},
 			NotableFrameCanAllocate={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=14
+				[5]=17
 			},
 			NotableFrameUnallocated={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=15
+				[5]=18
 			},
 			["art/textures/interface/2d/2dart/uiimages/ingame/abyss/abysslichpassiveskillscreenjewelsocketactive.dds"]={
 				[1]=0,
@@ -1544,63 +1676,63 @@ return {
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=4
+				[5]=7
 			},
 			["art/textures/interface/2d/2dart/uiimages/ingame/deliriumpassiveskillscreenjewelsocketcanallocate.dds"]={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=5
+				[5]=8
 			},
 			["art/textures/interface/2d/2dart/uiimages/ingame/deliriumpassiveskillscreenjewelsocketnormal.dds"]={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=6
+				[5]=9
 			},
 			["art/textures/interface/2d/2dart/uiimages/ingame/lichpassiveskillscreenjewelsocketactive.dds"]={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=7
+				[5]=10
 			},
 			["art/textures/interface/2d/2dart/uiimages/ingame/lichpassiveskillscreenjewelsocketcanallocate.dds"]={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=8
+				[5]=11
 			},
 			["art/textures/interface/2d/2dart/uiimages/ingame/lichpassiveskillscreenjewelsocketnormal.dds"]={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=9
+				[5]=12
 			},
 			["art/textures/interface/2d/2dart/uiimages/ingame/oraclepassiveskillscreennotableframeactive.dds"]={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=10
+				[5]=13
 			},
 			["art/textures/interface/2d/2dart/uiimages/ingame/oraclepassiveskillscreennotableframecanallocate.dds"]={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=11
+				[5]=14
 			},
 			["art/textures/interface/2d/2dart/uiimages/ingame/oraclepassiveskillscreennotableframenormal.dds"]={
 				[1]=0,
 				[2]=0,
 				[3]=151,
 				[4]=152,
-				[5]=12
+				[5]=15
 			}
 		},
 		["group-background_164_164_BC7.dds.zst"]={
@@ -2606,26 +2738,47 @@ return {
 			}
 		},
 		["group-background_228_232_BC7.dds.zst"]={
-			KeystoneFrameAllocated={
+			AbyssKeystoneFrameAllocated={
 				[1]=0,
 				[2]=0,
 				[3]=217,
 				[4]=221,
 				[5]=1
 			},
-			KeystoneFrameCanAllocate={
+			AbyssKeystoneFrameCanAllocate={
 				[1]=0,
 				[2]=0,
 				[3]=217,
 				[4]=221,
 				[5]=2
 			},
-			KeystoneFrameUnallocated={
+			AbyssKeystoneFrameUnallocated={
 				[1]=0,
 				[2]=0,
 				[3]=217,
 				[4]=221,
 				[5]=3
+			},
+			KeystoneFrameAllocated={
+				[1]=0,
+				[2]=0,
+				[3]=217,
+				[4]=221,
+				[5]=4
+			},
+			KeystoneFrameCanAllocate={
+				[1]=0,
+				[2]=0,
+				[3]=217,
+				[4]=221,
+				[5]=5
+			},
+			KeystoneFrameUnallocated={
+				[1]=0,
+				[2]=0,
+				[3]=217,
+				[4]=221,
+				[5]=6
 			}
 		},
 		["group-background_368_368_BC7.dds.zst"]={
@@ -2838,44 +2991,47 @@ return {
 		},
 		["legion_128_128_BC1.dds.zst"]={
 			["Art/2DArt/SkillIcons/passives/AbyssDexNotable.dds"]=1,
-			["Art/2DArt/SkillIcons/passives/AbyssIntNotable.dds"]=2,
-			["Art/2DArt/SkillIcons/passives/AbyssStrNotable.dds"]=3,
-			["Art/2DArt/SkillIcons/passives/AmanamusDefiance.dds"]=4,
-			["Art/2DArt/SkillIcons/passives/CorruptedDefences.dds"]=5,
-			["Art/2DArt/SkillIcons/passives/DevotionNotable.dds"]=6,
-			["Art/2DArt/SkillIcons/passives/DivineFlesh.dds"]=7,
-			["Art/2DArt/SkillIcons/passives/EternalEmpireDefensiveNotable.dds"]=8,
-			["Art/2DArt/SkillIcons/passives/EternalEmpireOffensiveNotable.dds"]=9,
-			["Art/2DArt/SkillIcons/passives/EternalYouth.dds"]=10,
-			["Art/2DArt/SkillIcons/passives/FocusedRage.dds"]=11,
-			["Art/2DArt/SkillIcons/passives/GlancingBlows.dds"]=12,
-			["Art/2DArt/SkillIcons/passives/InnerConviction.dds"]=13,
-			["Art/2DArt/SkillIcons/passives/KalguuranDexKeystone.dds"]=14,
-			["Art/2DArt/SkillIcons/passives/KalguuranDexNotable.dds"]=15,
-			["Art/2DArt/SkillIcons/passives/KalguuranIntKeystone.dds"]=16,
-			["Art/2DArt/SkillIcons/passives/KalguuranIntNotable.dds"]=17,
-			["Art/2DArt/SkillIcons/passives/KalguuranStrKeystone.dds"]=18,
-			["Art/2DArt/SkillIcons/passives/KalguuranStrNotable.dds"]=19,
-			["Art/2DArt/SkillIcons/passives/KulemaksSovereignty.dds"]=20,
-			["Art/2DArt/SkillIcons/passives/KurgasAmbition.dds"]=21,
-			["Art/2DArt/SkillIcons/passives/MiracleMaker.dds"]=22,
-			["Art/2DArt/SkillIcons/passives/OasisKeystone.dds"]=23,
-			["Art/2DArt/SkillIcons/passives/PowerOfPurpose.dds"]=24,
-			["Art/2DArt/SkillIcons/passives/SharpandBrittle.dds"]=25,
-			["Art/2DArt/SkillIcons/passives/SoulTetherKeystone.dds"]=26,
-			["Art/2DArt/SkillIcons/passives/StrengthOfBlood.dds"]=27,
-			["Art/2DArt/SkillIcons/passives/SupremeDecadence.dds"]=28,
-			["Art/2DArt/SkillIcons/passives/SupremeEgo.dds"]=29,
-			["Art/2DArt/SkillIcons/passives/SupremeGrandstand.dds"]=30,
-			["Art/2DArt/SkillIcons/passives/SupremeProdigy.dds"]=31,
-			["Art/2DArt/SkillIcons/passives/TecrodsBrutality.dds"]=32,
-			["Art/2DArt/SkillIcons/passives/TemperedByWar.dds"]=33,
-			["Art/2DArt/SkillIcons/passives/TheBlindMonk.dds"]=34,
-			["Art/2DArt/SkillIcons/passives/TranscendenceKeystone.dds"]=35,
-			["Art/2DArt/SkillIcons/passives/UlamansVision.dds"]=36,
-			["Art/2DArt/SkillIcons/passives/VaalNotableDefensive.dds"]=37,
-			["Art/2DArt/SkillIcons/passives/VaalNotableOffensive.dds"]=38,
-			["Art/2DArt/SkillIcons/passives/WindDancer.dds"]=39
+			["Art/2DArt/SkillIcons/passives/AbyssDexNotableConverted.dds"]=2,
+			["Art/2DArt/SkillIcons/passives/AbyssIntNotable.dds"]=3,
+			["Art/2DArt/SkillIcons/passives/AbyssIntNotableConverted.dds"]=4,
+			["Art/2DArt/SkillIcons/passives/AbyssStrNotable.dds"]=5,
+			["Art/2DArt/SkillIcons/passives/AbyssStrNotableConverted.dds"]=6,
+			["Art/2DArt/SkillIcons/passives/AmanamusDefiance.dds"]=7,
+			["Art/2DArt/SkillIcons/passives/CorruptedDefences.dds"]=8,
+			["Art/2DArt/SkillIcons/passives/DevotionNotable.dds"]=9,
+			["Art/2DArt/SkillIcons/passives/DivineFlesh.dds"]=10,
+			["Art/2DArt/SkillIcons/passives/EternalEmpireDefensiveNotable.dds"]=11,
+			["Art/2DArt/SkillIcons/passives/EternalEmpireOffensiveNotable.dds"]=12,
+			["Art/2DArt/SkillIcons/passives/EternalYouth.dds"]=13,
+			["Art/2DArt/SkillIcons/passives/FocusedRage.dds"]=14,
+			["Art/2DArt/SkillIcons/passives/GlancingBlows.dds"]=15,
+			["Art/2DArt/SkillIcons/passives/InnerConviction.dds"]=16,
+			["Art/2DArt/SkillIcons/passives/KalguuranDexKeystone.dds"]=17,
+			["Art/2DArt/SkillIcons/passives/KalguuranDexNotable.dds"]=18,
+			["Art/2DArt/SkillIcons/passives/KalguuranIntKeystone.dds"]=19,
+			["Art/2DArt/SkillIcons/passives/KalguuranIntNotable.dds"]=20,
+			["Art/2DArt/SkillIcons/passives/KalguuranStrKeystone.dds"]=21,
+			["Art/2DArt/SkillIcons/passives/KalguuranStrNotable.dds"]=22,
+			["Art/2DArt/SkillIcons/passives/KulemaksSovereignty.dds"]=23,
+			["Art/2DArt/SkillIcons/passives/KurgasAmbition.dds"]=24,
+			["Art/2DArt/SkillIcons/passives/MiracleMaker.dds"]=25,
+			["Art/2DArt/SkillIcons/passives/OasisKeystone.dds"]=26,
+			["Art/2DArt/SkillIcons/passives/PowerOfPurpose.dds"]=27,
+			["Art/2DArt/SkillIcons/passives/SharpandBrittle.dds"]=28,
+			["Art/2DArt/SkillIcons/passives/SoulTetherKeystone.dds"]=29,
+			["Art/2DArt/SkillIcons/passives/StrengthOfBlood.dds"]=30,
+			["Art/2DArt/SkillIcons/passives/SupremeDecadence.dds"]=31,
+			["Art/2DArt/SkillIcons/passives/SupremeEgo.dds"]=32,
+			["Art/2DArt/SkillIcons/passives/SupremeGrandstand.dds"]=33,
+			["Art/2DArt/SkillIcons/passives/SupremeProdigy.dds"]=34,
+			["Art/2DArt/SkillIcons/passives/TecrodsBrutality.dds"]=35,
+			["Art/2DArt/SkillIcons/passives/TemperedByWar.dds"]=36,
+			["Art/2DArt/SkillIcons/passives/TheBlindMonk.dds"]=37,
+			["Art/2DArt/SkillIcons/passives/TranscendenceKeystone.dds"]=38,
+			["Art/2DArt/SkillIcons/passives/UlamansVision.dds"]=39,
+			["Art/2DArt/SkillIcons/passives/VaalNotableDefensive.dds"]=40,
+			["Art/2DArt/SkillIcons/passives/VaalNotableOffensive.dds"]=41,
+			["Art/2DArt/SkillIcons/passives/WindDancer.dds"]=42
 		},
 		["legion_572_572_BC7.dds.zst"]={
 			["art/textures/interface/2d/2dart/uiimages/ingame/passiveskillscreeneternalempirejewelcircle1.dds"]={
@@ -2963,12 +3119,30 @@ return {
 				[5]=12
 			}
 		},
+		["legion_580_576_BC7.dds.zst"]={
+			["art/textures/interface/2d/2dart/uiimages/ingame/abyss/abyssactivepatternnotable.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=571,
+				[4]=565,
+				[5]=1
+			}
+		},
 		["legion_64_64_BC1.dds.zst"]={
 			["Art/2DArt/SkillIcons/passives/AbyssJewelNode.dds"]=1,
 			["Art/2DArt/SkillIcons/passives/DevotionNode.dds"]=2,
 			["Art/2DArt/SkillIcons/passives/EternalEmpireBlank.dds"]=3,
 			["Art/2DArt/SkillIcons/passives/VaalDefensive.dds"]=4,
 			["Art/2DArt/SkillIcons/passives/VaalOffensive.dds"]=5
+		},
+		["legion_784_776_BC7.dds.zst"]={
+			["art/textures/interface/2d/2dart/uiimages/ingame/abyss/abyssactivepatternkeystone.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=774,
+				[4]=766,
+				[5]=1
+			}
 		},
 		["mastery-active-effect_784_776_BC7.dds.zst"]={
 			["Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryAccuracyPattern"]={
@@ -4524,8 +4698,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-16119.101927197,
-			y=4438.4370503224
+			x=-16120.833978005,
+			y=4439.4370503224
 		},
 		[6]={
 			nodes={
@@ -4534,8 +4708,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-16119.101927197,
-			y=4819.1370503224
+			x=-16120.833978005,
+			y=4820.1370503224
 		},
 		[7]={
 			nodes={
@@ -4564,8 +4738,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15906.431927197,
-			y=4073.9070503224
+			x=-15908.163978005,
+			y=4074.9070503224
 		},
 		[10]={
 			nodes={
@@ -4574,8 +4748,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15906.431927197,
-			y=4819.1370503224
+			x=-15908.163978005,
+			y=4820.1370503224
 		},
 		[11]={
 			nodes={
@@ -4624,8 +4798,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15694.431927197,
-			y=4438.4370503224
+			x=-15696.163978005,
+			y=4439.4370503224
 		},
 		[16]={
 			nodes={
@@ -4634,8 +4808,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15694.431927197,
-			y=4819.1370503224
+			x=-15696.163978005,
+			y=4820.1370503224
 		},
 		[17]={
 			nodes={
@@ -4644,8 +4818,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15482.431927197,
-			y=4438.4370503224
+			x=-15484.163978005,
+			y=4439.4370503224
 		},
 		[18]={
 			nodes={
@@ -4654,8 +4828,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15482.431927197,
-			y=4819.1370503224
+			x=-15484.163978005,
+			y=4820.1370503224
 		},
 		[19]={
 			nodes={
@@ -4664,8 +4838,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15479.931927197,
-			y=5558.0570503224
+			x=-15481.663978005,
+			y=5559.0570503224
 		},
 		[20]={
 			nodes={
@@ -4674,8 +4848,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15422.891927197,
-			y=5717.9970503224
+			x=-15424.623978005,
+			y=5718.9970503224
 		},
 		[21]={
 			nodes={
@@ -4715,8 +4889,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15325.041927197,
-			y=5867.8370503224
+			x=-15326.773978005,
+			y=5868.8370503224
 		},
 		[25]={
 			nodes={
@@ -4725,8 +4899,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15270.431927197,
-			y=4438.4370503224
+			x=-15272.163978005,
+			y=4439.4370503224
 		},
 		[26]={
 			nodes={
@@ -4735,8 +4909,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15270.391927197,
-			y=4073.9070503224
+			x=-15272.123978005,
+			y=4074.9070503224
 		},
 		[27]={
 			nodes={
@@ -4745,8 +4919,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15190.211927197,
-			y=5992.6870503224
+			x=-15191.943978005,
+			y=5993.6870503224
 		},
 		[28]={
 			nodes={
@@ -4755,8 +4929,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14606.81101513,
-			y=7334.015606703
+			x=-14612.873192956,
+			y=7337.515606703
 		},
 		[29]={
 			nodes={
@@ -4765,8 +4939,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14606.81101513,
-			y=7697.015606703
+			x=-14612.873192956,
+			y=7700.515606703
 		},
 		[30]={
 			nodes={
@@ -4775,8 +4949,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14606.81101513,
-			y=8060.015606703
+			x=-14612.873192956,
+			y=8063.515606703
 		},
 		[31]={
 			nodes={
@@ -4785,8 +4959,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14539.78101513,
-			y=7083.845606703
+			x=-14545.843192956,
+			y=7087.345606703
 		},
 		[32]={
 			nodes={
@@ -4795,8 +4969,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-15031.611927197,
-			y=6079.3970503224
+			x=-15033.343978005,
+			y=6080.3970503224
 		},
 		[33]={
 			nodes={
@@ -4805,8 +4979,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14450.05101513,
-			y=7505.725606703
+			x=-14456.113192956,
+			y=7509.225606703
 		},
 		[34]={
 			nodes={
@@ -4815,8 +4989,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14450.05101513,
-			y=7918.875606703
+			x=-14456.113192956,
+			y=7922.375606703
 		},
 		[35]={
 			nodes={
@@ -4865,8 +5039,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14861.501927197,
-			y=6123.0170503224
+			x=-14863.233978005,
+			y=6124.0170503224
 		},
 		[40]={
 			nodes={
@@ -4875,8 +5049,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14352.33101513,
-			y=7083.805606703
+			x=-14358.393192956,
+			y=7087.305606703
 		},
 		[41]={
 			nodes={
@@ -4885,8 +5059,8 @@ return {
 			orbits={
 				[1]=9
 			},
-			x=-14787.651927197,
-			y=4798.3970503224
+			x=-14789.383978005,
+			y=4799.3970503224
 		},
 		[42]={
 			nodes={
@@ -4895,8 +5069,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14285.47101513,
-			y=8597.995606703
+			x=-14291.533192956,
+			y=8601.495606703
 		},
 		[43]={
 			nodes={
@@ -4905,8 +5079,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14285.29101513,
-			y=7334.015606703
+			x=-14291.353192956,
+			y=7337.515606703
 		},
 		[44]={
 			nodes={
@@ -4915,8 +5089,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14285.29101513,
-			y=7697.015606703
+			x=-14291.353192956,
+			y=7700.515606703
 		},
 		[45]={
 			nodes={
@@ -4925,8 +5099,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14285.29101513,
-			y=8423.795606703
+			x=-14291.353192956,
+			y=8427.295606703
 		},
 		[46]={
 			nodes={
@@ -4935,8 +5109,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14284.67101513,
-			y=8060.015606703
+			x=-14290.733192956,
+			y=8063.515606703
 		},
 		[47]={
 			nodes={
@@ -4945,8 +5119,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14769.631927197,
-			y=5458.3970503224
+			x=-14771.363978005,
+			y=5459.3970503224
 		},
 		[48]={
 			nodes={
@@ -4955,8 +5129,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14678.231927197,
-			y=6123.0170503224
+			x=-14679.963978005,
+			y=6124.0170503224
 		},
 		[49]={
 			nodes={
@@ -4965,8 +5139,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14511.001927197,
-			y=6079.3970503224
+			x=-14512.733978005,
+			y=6080.3970503224
 		},
 		[50]={
 			nodes={
@@ -4985,8 +5159,8 @@ return {
 			orbits={
 				[1]=6
 			},
-			x=-13880.21101513,
-			y=8004.295606703
+			x=-13886.273192956,
+			y=8007.795606703
 		},
 		[52]={
 			nodes={
@@ -4995,8 +5169,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14353.191927197,
-			y=5992.6870503224
+			x=-14354.923978005,
+			y=5993.6870503224
 		},
 		[53]={
 			nodes={
@@ -5005,8 +5179,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-13831.53101513,
-			y=8677.045606703
+			x=-13837.593192956,
+			y=8680.545606703
 		},
 		[54]={
 			nodes={
@@ -5015,8 +5189,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-13827.72101513,
-			y=8346.605606703
+			x=-13833.783192956,
+			y=8350.105606703
 		},
 		[55]={
 			nodes={
@@ -5025,8 +5199,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14229.211927197,
-			y=5867.8370503224
+			x=-14230.943978005,
+			y=5868.8370503224
 		},
 		[56]={
 			nodes={
@@ -5035,8 +5209,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14136.951927197,
-			y=5717.9970503224
+			x=-14138.683978005,
+			y=5718.9970503224
 		},
 		[57]={
 			nodes={
@@ -5045,8 +5219,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-14062.601927197,
-			y=5558.0570503224
+			x=-14064.333978005,
+			y=5559.0570503224
 		},
 		[58]={
 			nodes={
@@ -5065,8 +5239,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-13456.74101513,
-			y=8286.915606703
+			x=-13462.803192956,
+			y=8290.415606703
 		},
 		[60]={
 			nodes={
@@ -5075,8 +5249,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-13427.83101513,
-			y=8705.925606703
+			x=-13433.893192956,
+			y=8709.425606703
 		},
 		[62]={
 			nodes={
@@ -5159,8 +5333,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-12395.901045607,
-			y=9837.0838448507
+			x=-12397.633096415,
+			y=9838.0838448507
 		},
 		[70]={
 			nodes={
@@ -5219,8 +5393,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-11998.951045607,
-			y=9614.1838448507
+			x=-12000.683096415,
+			y=9615.1838448507
 		},
 		[76]={
 			nodes={
@@ -5229,8 +5403,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-11821.031045607,
-			y=10122.973844851
+			x=-11822.763096415,
+			y=10123.973844851
 		},
 		[77]={
 			nodes={
@@ -5253,8 +5427,8 @@ return {
 				[4]=7,
 				[5]=9
 			},
-			x=-11560.091045607,
-			y=10394.963844851
+			x=-11561.823096415,
+			y=10395.963844851
 		},
 		[78]={
 			nodes={
@@ -5263,8 +5437,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-11494.591045607,
-			y=11397.883844851
+			x=-11496.323096415,
+			y=11398.883844851
 		},
 		[79]={
 			nodes={
@@ -5273,8 +5447,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-11454.221045607,
-			y=10756.733844851
+			x=-11455.953096415,
+			y=10757.733844851
 		},
 		[80]={
 			nodes={
@@ -5283,8 +5457,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=-11100.601045607,
-			y=11172.483844851
+			x=-11102.333096415,
+			y=11173.483844851
 		},
 		[86]={
 			nodes={
@@ -7202,7 +7376,7 @@ return {
 				[1]=0
 			},
 			x=-1028.4703459825,
-			y=15926.500291259
+			y=15928.500291259
 		},
 		[230]={
 			nodes={
@@ -7419,7 +7593,7 @@ return {
 				[1]=0
 			},
 			x=-725.97034598253,
-			y=16707.190291259
+			y=16709.190291259
 		},
 		[246]={
 			nodes={
@@ -7571,7 +7745,7 @@ return {
 				[1]=0
 			},
 			x=-515.80034598253,
-			y=15646.330291259
+			y=15648.330291259
 		},
 		[257]={
 			nodes={
@@ -8025,7 +8199,7 @@ return {
 				[4]=8
 			},
 			x=22.379654017468,
-			y=15546.750291259
+			y=15548.750291259
 		},
 		[289]={
 			nodes={
@@ -8035,7 +8209,7 @@ return {
 				[1]=0
 			},
 			x=22.379654017468,
-			y=16596.080291259
+			y=16598.080291259
 		},
 		[290]={
 			nodes={
@@ -8045,7 +8219,7 @@ return {
 				[1]=0
 			},
 			x=26.729654017468,
-			y=15646.330291259
+			y=15648.330291259
 		},
 		[291]={
 			nodes={
@@ -8055,7 +8229,7 @@ return {
 				[1]=0
 			},
 			x=26.729654017468,
-			y=15948.310291259
+			y=15950.310291259
 		},
 		[292]={
 			nodes={
@@ -8065,7 +8239,7 @@ return {
 				[1]=0
 			},
 			x=26.729654017468,
-			y=16229.120291259
+			y=16231.120291259
 		},
 		[293]={
 			nodes={
@@ -8285,7 +8459,7 @@ return {
 				[1]=0
 			},
 			x=2206.941488019,
-			y=15163.039415167
+			y=15170.039415167
 		},
 		[308]={
 			nodes={
@@ -8419,7 +8593,7 @@ return {
 				[1]=0
 			},
 			x=2418.441488019,
-			y=15529.369415167
+			y=15536.369415167
 		},
 		[318]={
 			nodes={
@@ -8463,7 +8637,7 @@ return {
 				[1]=0
 			},
 			x=560.54965401747,
-			y=15646.330291259
+			y=15648.330291259
 		},
 		[322]={
 			nodes={
@@ -8473,7 +8647,7 @@ return {
 				[1]=0
 			},
 			x=2527.921488019,
-			y=15120.769415167
+			y=15127.769415167
 		},
 		[323]={
 			nodes={
@@ -8515,7 +8689,7 @@ return {
 				[1]=0
 			},
 			x=2629.941488019,
-			y=15895.699415167
+			y=15902.699415167
 		},
 		[327]={
 			nodes={
@@ -8652,7 +8826,7 @@ return {
 				[1]=0
 			},
 			x=2726.7151094136,
-			y=-16520.239541646
+			y=-16522.239541646
 		},
 		[337]={
 			nodes={
@@ -8662,7 +8836,7 @@ return {
 				[1]=0
 			},
 			x=2726.7151094136,
-			y=-14316.419541646
+			y=-14318.419541646
 		},
 		[338]={
 			nodes={
@@ -8672,7 +8846,7 @@ return {
 				[1]=0
 			},
 			x=2739.421488019,
-			y=15487.109415167
+			y=15494.109415167
 		},
 		[339]={
 			nodes={
@@ -8682,7 +8856,7 @@ return {
 				[1]=0
 			},
 			x=799.83965401747,
-			y=16707.190291259
+			y=16709.190291259
 		},
 		[340]={
 			nodes={
@@ -8783,7 +8957,7 @@ return {
 				[1]=0
 			},
 			x=2828.6351094136,
-			y=-16082.639541646
+			y=-16084.639541646
 		},
 		[347]={
 			nodes={
@@ -8816,7 +8990,7 @@ return {
 				[1]=0
 			},
 			x=2869.651488019,
-			y=16135.409415167
+			y=16142.409415167
 		},
 		[350]={
 			nodes={
@@ -8955,7 +9129,7 @@ return {
 				[1]=0
 			},
 			x=3024.181488019,
-			y=14820.959415167
+			y=14827.959415167
 		},
 		[360]={
 			nodes={
@@ -8965,7 +9139,7 @@ return {
 				[1]=0
 			},
 			x=3024.181488019,
-			y=15243.969415167
+			y=15250.969415167
 		},
 		[361]={
 			nodes={
@@ -8975,7 +9149,7 @@ return {
 				[1]=0
 			},
 			x=3024.181488019,
-			y=15666.969415167
+			y=15673.969415167
 		},
 		[362]={
 			nodes={
@@ -8985,7 +9159,7 @@ return {
 				[1]=0
 			},
 			x=3040.6851094136,
-			y=-15421.219541646
+			y=-15423.219541646
 		},
 		[363]={
 			nodes={
@@ -9024,7 +9198,7 @@ return {
 				[1]=0
 			},
 			x=1106.1996540175,
-			y=15926.500291259
+			y=15928.500291259
 		},
 		[366]={
 			nodes={
@@ -9064,7 +9238,7 @@ return {
 				[1]=0
 			},
 			x=3111.921488019,
-			y=15994.419415167
+			y=16001.419415167
 		},
 		[370]={
 			nodes={
@@ -9084,7 +9258,7 @@ return {
 				[1]=0
 			},
 			x=3107.3351094136,
-			y=-14316.419541646
+			y=-14318.419541646
 		},
 		[372]={
 			nodes={
@@ -9188,7 +9362,7 @@ return {
 				[1]=2
 			},
 			x=3230.2751094136,
-			y=-16146.949541646
+			y=-16148.949541646
 		},
 		[379]={
 			nodes={
@@ -9198,7 +9372,7 @@ return {
 				[1]=9
 			},
 			x=3230.2751094136,
-			y=-15207.249541646
+			y=-15209.249541646
 		},
 		[380]={
 			nodes={
@@ -9208,7 +9382,7 @@ return {
 				[1]=6
 			},
 			x=3252.201488019,
-			y=15678.949415167
+			y=15685.949415167
 		},
 		[381]={
 			nodes={
@@ -9245,7 +9419,7 @@ return {
 				[1]=4
 			},
 			x=3294.0451094136,
-			y=-16066.949541646
+			y=-16068.949541646
 		},
 		[384]={
 			nodes={
@@ -9281,7 +9455,7 @@ return {
 				[1]=0
 			},
 			x=-4412.0930451617,
-			y=15102.650574792
+			y=15104.650574792
 		},
 		[387]={
 			nodes={
@@ -9335,7 +9509,7 @@ return {
 				[1]=0
 			},
 			x=3370.1251094136,
-			y=-14316.019541646
+			y=-14318.019541646
 		},
 		[391]={
 			nodes={
@@ -9345,7 +9519,7 @@ return {
 				[1]=0
 			},
 			x=3392.521488019,
-			y=15994.249415167
+			y=16001.249415167
 		},
 		[392]={
 			nodes={
@@ -9355,7 +9529,7 @@ return {
 				[1]=0
 			},
 			x=3402.6551094136,
-			y=-15421.219541646
+			y=-15423.219541646
 		},
 		[393]={
 			nodes={
@@ -9365,7 +9539,7 @@ return {
 				[1]=0
 			},
 			x=-4302.9730451617,
-			y=14913.650574792
+			y=14915.650574792
 		},
 		[394]={
 			nodes={
@@ -9375,7 +9549,7 @@ return {
 				[1]=0
 			},
 			x=-4302.9730451617,
-			y=15039.650574792
+			y=15041.650574792
 		},
 		[395]={
 			nodes={
@@ -9445,7 +9619,7 @@ return {
 				[1]=0
 			},
 			x=3480.491488019,
-			y=14819.939415167
+			y=14826.939415167
 		},
 		[400]={
 			nodes={
@@ -9455,7 +9629,7 @@ return {
 				[1]=0
 			},
 			x=3480.491488019,
-			y=15242.949415167
+			y=15249.949415167
 		},
 		[401]={
 			nodes={
@@ -9465,7 +9639,7 @@ return {
 				[1]=0
 			},
 			x=3480.491488019,
-			y=15665.949415167
+			y=15672.949415167
 		},
 		[402]={
 			nodes={
@@ -9517,7 +9691,7 @@ return {
 				[1]=0
 			},
 			x=-4193.8630451617,
-			y=15102.650574792
+			y=15104.650574792
 		},
 		[406]={
 			nodes={
@@ -9527,7 +9701,7 @@ return {
 				[1]=0
 			},
 			x=-4167.0930451617,
-			y=15546.760574792
+			y=15548.760574792
 		},
 		[407]={
 			nodes={
@@ -9575,7 +9749,7 @@ return {
 				[1]=0
 			},
 			x=3593.6051094136,
-			y=-16317.889541646
+			y=-16319.889541646
 		},
 		[411]={
 			nodes={
@@ -9609,7 +9783,7 @@ return {
 				[1]=0
 			},
 			x=3635.451488019,
-			y=16134.699415167
+			y=16141.699415167
 		},
 		[414]={
 			nodes={
@@ -9619,7 +9793,7 @@ return {
 				[1]=0
 			},
 			x=3627.9251094136,
-			y=-16082.639541646
+			y=-16084.639541646
 		},
 		[415]={
 			nodes={
@@ -9648,7 +9822,7 @@ return {
 				[1]=0
 			},
 			x=-4082.4230451617,
-			y=14628.030574792
+			y=14630.030574792
 		},
 		[417]={
 			nodes={
@@ -9808,7 +9982,7 @@ return {
 				[1]=0
 			},
 			x=3733.2751094136,
-			y=-16527.249541646
+			y=-16529.249541646
 		},
 		[430]={
 			nodes={
@@ -9818,7 +9992,7 @@ return {
 				[1]=0
 			},
 			x=3733.2751094136,
-			y=-14316.019541646
+			y=-14318.019541646
 		},
 		[431]={
 			nodes={
@@ -9838,7 +10012,7 @@ return {
 				[1]=0
 			},
 			x=3775.731488019,
-			y=16377.669415167
+			y=16384.669415167
 		},
 		[433]={
 			nodes={
@@ -9848,7 +10022,7 @@ return {
 				[1]=0
 			},
 			x=-3946.5530451617,
-			y=15135.140574792
+			y=15137.140574792
 		},
 		[434]={
 			nodes={
@@ -9938,7 +10112,7 @@ return {
 				[1]=0
 			},
 			x=-3810.6630451617,
-			y=15642.260574792
+			y=15644.260574792
 		},
 		[442]={
 			nodes={
@@ -9963,7 +10137,7 @@ return {
 				[1]=0
 			},
 			x=3929.031488019,
-			y=15965.199415167
+			y=15972.199415167
 		},
 		[444]={
 			nodes={
@@ -10147,7 +10321,7 @@ return {
 				[1]=0
 			},
 			x=-3674.7830451617,
-			y=16149.370574792
+			y=16151.370574792
 		},
 		[458]={
 			nodes={
@@ -10177,7 +10351,7 @@ return {
 				[1]=0
 			},
 			x=4069.301488019,
-			y=16208.169415167
+			y=16215.169415167
 		},
 		[461]={
 			nodes={
@@ -10305,7 +10479,7 @@ return {
 				[1]=0
 			},
 			x=4295.151488019,
-			y=15983.139415167
+			y=15990.139415167
 		},
 		[470]={
 			nodes={
@@ -10474,7 +10648,7 @@ return {
 				[1]=0
 			},
 			x=4459.721488019,
-			y=15683.469415167
+			y=15690.469415167
 		},
 		[483]={
 			nodes={
@@ -10548,7 +10722,7 @@ return {
 				[1]=9
 			},
 			x=-3208.3430451617,
-			y=15211.520574792
+			y=15213.520574792
 		},
 		[488]={
 			nodes={
@@ -10934,7 +11108,7 @@ return {
 				[1]=0
 			},
 			x=-2863.1830451617,
-			y=15383.910574792
+			y=15385.910574792
 		},
 		[516]={
 			nodes={
@@ -11118,7 +11292,7 @@ return {
 				[1]=0
 			},
 			x=-2738.2930451617,
-			y=16153.010574792
+			y=16155.010574792
 		},
 		[531]={
 			nodes={
@@ -11164,7 +11338,7 @@ return {
 				[1]=0
 			},
 			x=-2727.0430451617,
-			y=14875.830574792
+			y=14877.830574792
 		},
 		[534]={
 			nodes={
@@ -11283,7 +11457,7 @@ return {
 				[1]=0
 			},
 			x=-2602.1530451617,
-			y=15644.940574792
+			y=15646.940574792
 		},
 		[544]={
 			nodes={
@@ -11350,7 +11524,7 @@ return {
 				[4]=8
 			},
 			x=9.0949470177293e-13,
-			y=-15546.765136719
+			y=-15548.765136719
 		},
 		[548]={
 			nodes={
@@ -11380,7 +11554,7 @@ return {
 				[1]=0
 			},
 			x=-2502.4330451617,
-			y=16388.870574792
+			y=16390.870574792
 		},
 		[551]={
 			nodes={
@@ -11390,7 +11564,7 @@ return {
 				[1]=0
 			},
 			x=-2466.0130451617,
-			y=15136.860574792
+			y=15138.860574792
 		},
 		[552]={
 			nodes={
@@ -11537,7 +11711,7 @@ return {
 				[1]=0
 			},
 			x=-2366.0430451617,
-			y=15879.830574792
+			y=15881.830574792
 		},
 		[563]={
 			nodes={
@@ -11557,7 +11731,7 @@ return {
 				[1]=0
 			},
 			x=-2329.8730451617,
-			y=14628.780574792
+			y=14630.780574792
 		},
 		[565]={
 			nodes={
@@ -11682,7 +11856,7 @@ return {
 				[1]=0
 			},
 			x=-2229.6330451617,
-			y=15370.790574792
+			y=15372.790574792
 		},
 		[574]={
 			nodes={
@@ -11888,7 +12062,7 @@ return {
 				[1]=0
 			},
 			x=-2093.2330451617,
-			y=14861.740574792
+			y=14863.740574792
 		},
 		[590]={
 			nodes={
@@ -11944,7 +12118,7 @@ return {
 				[1]=0
 			},
 			x=5660.4216959661,
-			y=-14377.641217109
+			y=-14384.641217109
 		},
 		[594]={
 			nodes={
@@ -12156,7 +12330,7 @@ return {
 				[1]=0
 			},
 			x=5882.2416959661,
-			y=-15234.651217109
+			y=-15241.651217109
 		},
 		[611]={
 			nodes={
@@ -12608,7 +12782,7 @@ return {
 				[8]=8
 			},
 			x=6319.3716959661,
-			y=-14679.541217109
+			y=-14686.541217109
 		},
 		[642]={
 			nodes={
@@ -13063,7 +13237,7 @@ return {
 				[1]=0
 			},
 			x=6756.5616959661,
-			y=-15234.651217109
+			y=-15241.651217109
 		},
 		[679]={
 			nodes={
@@ -14240,7 +14414,7 @@ return {
 				[1]=0
 			},
 			x=-9473.5114156951,
-			y=-13344.137033218
+			y=-13346.137033218
 		},
 		[767]={
 			nodes={
@@ -14351,7 +14525,7 @@ return {
 				[1]=0
 			},
 			x=-9304.0614156951,
-			y=-13507.497033218
+			y=-13509.497033218
 		},
 		[775]={
 			nodes={
@@ -14634,7 +14808,7 @@ return {
 				[4]=8
 			},
 			x=-9132.2814156951,
-			y=-12579.507033218
+			y=-12581.507033218
 		},
 		[794]={
 			nodes={
@@ -15232,7 +15406,7 @@ return {
 				[1]=0
 			},
 			x=-8561.6214156951,
-			y=-13001.437033218
+			y=-13003.437033218
 		},
 		[844]={
 			nodes={
@@ -16421,7 +16595,7 @@ return {
 				[1]=0
 			},
 			x=-7077.2916959661,
-			y=-15153.531217109
+			y=-15155.531217109
 		},
 		[940]={
 			nodes={
@@ -16531,7 +16705,7 @@ return {
 				[1]=0
 			},
 			x=-7001.4816959661,
-			y=-14067.501217109
+			y=-14069.501217109
 		},
 		[949]={
 			nodes={
@@ -16974,7 +17148,7 @@ return {
 				[1]=0
 			},
 			x=-6563.3716959661,
-			y=-13772.791217109
+			y=-13774.791217109
 		},
 		[980]={
 			nodes={
@@ -17140,7 +17314,7 @@ return {
 				[4]=8
 			},
 			x=-6319.3716959661,
-			y=-14203.541217109
+			y=-14205.541217109
 		},
 		[994]={
 			nodes={
@@ -17413,7 +17587,7 @@ return {
 				[1]=0
 			},
 			x=-6075.3516959661,
-			y=-13772.791217109
+			y=-13774.791217109
 		},
 		[1016]={
 			nodes={
@@ -17960,7 +18134,7 @@ return {
 				[1]=0
 			},
 			x=-5648.4816959661,
-			y=-14067.501217109
+			y=-14069.501217109
 		},
 		[1058]={
 			nodes={
@@ -18036,7 +18210,7 @@ return {
 				[1]=0
 			},
 			x=-5560.9516959661,
-			y=-15153.501217109
+			y=-15155.501217109
 		},
 		[1065]={
 			nodes={
@@ -19284,7 +19458,7 @@ return {
 				[1]=0
 			},
 			x=-3941.5251094136,
-			y=-15586.089541646
+			y=-15588.089541646
 		},
 		[1161]={
 			nodes={
@@ -19553,7 +19727,7 @@ return {
 				[1]=0
 			},
 			x=-3677.4251094136,
-			y=-16234.729541646
+			y=-16236.729541646
 		},
 		[1183]={
 			nodes={
@@ -19666,7 +19840,7 @@ return {
 				[1]=0
 			},
 			x=-3593.3351094136,
-			y=-16051.419541646
+			y=-16053.419541646
 		},
 		[1192]={
 			nodes={
@@ -19975,7 +20149,7 @@ return {
 				[3]=8
 			},
 			x=-3230.2751094136,
-			y=-15207.249541646
+			y=-15209.249541646
 		},
 		[1216]={
 			nodes={
@@ -20478,7 +20652,7 @@ return {
 				[1]=0
 			},
 			x=-2784.3151094136,
-			y=-16234.729541646
+			y=-16236.729541646
 		},
 		[1257]={
 			nodes={
@@ -20719,7 +20893,7 @@ return {
 				[1]=0
 			},
 			x=-2412.6351094136,
-			y=-15898.889541646
+			y=-15900.889541646
 		},
 		[1276]={
 			nodes={
@@ -24221,8 +24395,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15371.480358698,
-			y=2616.7256992497
+			x=15373.212409506,
+			y=2617.7256992497
 		},
 		[1551]={
 			nodes={
@@ -24244,8 +24418,8 @@ return {
 				[5]=8,
 				[6]=9
 			},
-			x=15460.430358698,
-			y=1628.1856992497
+			x=15462.162409506,
+			y=1629.1856992497
 		},
 		[1552]={
 			nodes={
@@ -24254,8 +24428,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15552.250358698,
-			y=2167.0456992497
+			x=15553.982409506,
+			y=2168.0456992497
 		},
 		[1553]={
 			nodes={
@@ -24264,8 +24438,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15654.500358698,
-			y=2540.8956992497
+			x=15656.232409506,
+			y=2541.8956992497
 		},
 		[1554]={
 			nodes={
@@ -24298,8 +24472,8 @@ return {
 				[5]=8,
 				[6]=9
 			},
-			x=13486.994220367,
-			y=-7733.2438988933
+			x=13488.726271174,
+			y=-7734.2438988933
 		},
 		[1555]={
 			nodes={
@@ -24308,8 +24482,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15918.770358698,
-			y=1995.6856992497
+			x=15920.502409506,
+			y=1996.6856992497
 		},
 		[1556]={
 			nodes={
@@ -24318,8 +24492,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15937.520358698,
-			y=2465.0556992497
+			x=15939.252409506,
+			y=2466.0556992497
 		},
 		[1557]={
 			nodes={
@@ -24328,8 +24502,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15971.490358698,
-			y=1439.8456992497
+			x=15973.222409506,
+			y=1440.8456992497
 		},
 		[1558]={
 			nodes={
@@ -24338,8 +24512,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=16012.290358698,
-			y=1832.6856992497
+			x=16014.022409506,
+			y=1833.6856992497
 		},
 		[1559]={
 			nodes={
@@ -24371,8 +24545,8 @@ return {
 				[7]=9,
 				[8]=8
 			},
-			x=11912.761258739,
-			y=-10808.257010789
+			x=11919.522739523,
+			y=-10810.068744105
 		},
 		[1560]={
 			nodes={
@@ -24381,8 +24555,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=16364.270358698,
-			y=949.95569924971
+			x=16366.002409506,
+			y=950.95569924971
 		},
 		[1561]={
 			nodes={
@@ -24391,8 +24565,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=16416.160358698,
-			y=1238.3156992497
+			x=16417.892409506,
+			y=1239.3156992497
 		},
 		[1562]={
 			nodes={
@@ -24408,8 +24582,8 @@ return {
 				[1]=9,
 				[2]=8
 			},
-			x=14785.281314235,
-			y=4805.3104826906
+			x=14787.013365042,
+			y=4806.3104826906
 		},
 		[1563]={
 			nodes={
@@ -24418,8 +24592,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=16469.230358698,
-			y=1526.4756992497
+			x=16470.962409506,
+			y=1527.4756992497
 		},
 		[1564]={
 			nodes={
@@ -24428,8 +24602,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15288.991314235,
-			y=4350.8104826906
+			x=15290.723365042,
+			y=4351.8104826906
 		},
 		[1565]={
 			nodes={
@@ -24438,8 +24612,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15288.991314235,
-			y=4471.8104826906
+			x=15290.723365042,
+			y=4472.8104826906
 		},
 		[1566]={
 			nodes={
@@ -24448,8 +24622,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15393.791314235,
-			y=4290.3104826906
+			x=15395.523365042,
+			y=4291.3104826906
 		},
 		[1567]={
 			nodes={
@@ -24458,8 +24632,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15393.791314235,
-			y=4411.3104826906
+			x=15395.523365042,
+			y=4412.3104826906
 		},
 		[1568]={
 			nodes={
@@ -24468,8 +24642,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15393.791314235,
-			y=4911.0004826906
+			x=15395.523365042,
+			y=4912.0004826906
 		},
 		[1569]={
 			nodes={
@@ -24478,8 +24652,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15498.581314235,
-			y=4349.4104826906
+			x=15500.313365042,
+			y=4350.4104826906
 		},
 		[1570]={
 			nodes={
@@ -24488,8 +24662,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15498.581314235,
-			y=4471.8104826906
+			x=15500.313365042,
+			y=4472.8104826906
 		},
 		[1571]={
 			nodes={
@@ -24498,8 +24672,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15675.421314235,
-			y=4911.0004826906
+			x=15677.153365042,
+			y=4912.0004826906
 		},
 		[1572]={
 			nodes={
@@ -24508,8 +24682,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15739.381314235,
-			y=4672.3404826906
+			x=15741.113365042,
+			y=4673.3404826906
 		},
 		[1573]={
 			nodes={
@@ -24518,8 +24692,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15851.451314235,
-			y=4800.8104826906
+			x=15853.183365042,
+			y=4801.8104826906
 		},
 		[1574]={
 			nodes={
@@ -24528,8 +24702,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15928.431314235,
-			y=4904.0004826906
+			x=15930.163365042,
+			y=4905.0004826906
 		},
 		[1575]={
 			nodes={
@@ -24538,8 +24712,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15928.431314235,
-			y=5186.2504826906
+			x=15930.163365042,
+			y=5187.2504826906
 		},
 		[1576]={
 			nodes={
@@ -24548,8 +24722,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15932.191314235,
-			y=4199.1104826906
+			x=15933.923365042,
+			y=4200.1104826906
 		},
 		[1577]={
 			nodes={
@@ -24558,8 +24732,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15932.191314235,
-			y=4531.3104826906
+			x=15933.923365042,
+			y=4532.3104826906
 		},
 		[1578]={
 			nodes={
@@ -24568,8 +24742,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=16007.351314235,
-			y=4800.7904826906
+			x=16009.083365042,
+			y=4801.7904826906
 		},
 		[1579]={
 			nodes={
@@ -24578,8 +24752,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=16117.601314235,
-			y=4671.3404826906
+			x=16119.333365042,
+			y=4672.3404826906
 		},
 		[1580]={
 			nodes={
@@ -24588,8 +24762,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=16182.151314235,
-			y=4911.0004826906
+			x=16183.883365042,
+			y=4912.0004826906
 		},
 		[1581]={
 			nodes={
@@ -24598,8 +24772,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=12155.48775751,
-			y=7772.5537505729
+			x=12160.437504978,
+			y=7777.5034980412
 		},
 		[1582]={
 			nodes={
@@ -24631,8 +24805,8 @@ return {
 				[3]=9,
 				[4]=5
 			},
-			x=14799.951367537,
-			y=-4762.3700120566
+			x=14801.683418345,
+			y=-4763.3700120566
 		},
 		[1583]={
 			nodes={
@@ -24641,8 +24815,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=12490.29775751,
-			y=8008.7037505729
+			x=12495.247504978,
+			y=8013.6534980412
 		},
 		[1584]={
 			nodes={
@@ -24651,8 +24825,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15158.101367537,
-			y=-4236.3700120566
+			x=15159.833418345,
+			y=-4237.3700120566
 		},
 		[1585]={
 			nodes={
@@ -24661,8 +24835,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=12560.33775751,
-			y=7737.9837505729
+			x=12565.287504978,
+			y=7742.9334980412
 		},
 		[1586]={
 			nodes={
@@ -24671,8 +24845,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15264.521367537,
-			y=-4418.0400120566
+			x=15266.253418345,
+			y=-4419.0400120566
 		},
 		[1587]={
 			nodes={
@@ -24681,8 +24855,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=12722.48775751,
-			y=7924.4637505729
+			x=12727.437504978,
+			y=7929.4134980412
 		},
 		[1588]={
 			nodes={
@@ -24691,8 +24865,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=15367.881367537,
-			y=-4235.0100120566
+			x=15369.613418345,
+			y=-4236.0100120566
 		},
 		[1589]={
 			nodes={
@@ -24701,8 +24875,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=12956.91775751,
-			y=8209.9237505729
+			x=12961.867504978,
+			y=8214.8734980412
 		},
 		[1590]={
 			nodes={
@@ -24711,8 +24885,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=13066.45775751,
-			y=7801.1337505729
+			x=13071.407504978,
+			y=7806.0834980412
 		},
 		[1591]={
 			nodes={
@@ -24743,8 +24917,8 @@ return {
 				[5]=8,
 				[6]=9
 			},
-			x=11656.97779015,
-			y=10781.951577101
+			x=11660.841493455,
+			y=10782.986853282
 		},
 		[1592]={
 			nodes={
@@ -24753,8 +24927,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=13289.47775751,
-			y=8076.4037505729
+			x=13294.427504978,
+			y=8081.3534980412
 		},
 		[1593]={
 			nodes={
@@ -24763,8 +24937,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=13473.25775751,
-			y=8428.6837505729
+			x=13478.207504978,
+			y=8433.6334980412
 		},
 		[1594]={
 			nodes={
@@ -24773,8 +24947,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=13624.14775751,
-			y=7862.8237505729
+			x=13629.097504978,
+			y=7867.7734980412
 		},
 		[1595]={
 			nodes={
@@ -24783,8 +24957,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=13830.25775751,
-			y=8428.6837505729
+			x=13835.207504978,
+			y=8433.6334980412
 		},
 		[1596]={
 			nodes={
@@ -24793,8 +24967,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=13856.52775751,
-			y=8228.3437505729
+			x=13861.477504978,
+			y=8233.2934980412
 		},
 		[1597]={
 			nodes={
@@ -24803,8 +24977,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=13933.95775751,
-			y=8041.6837505729
+			x=13938.907504978,
+			y=8046.6334980412
 		},
 		[1598]={
 			nodes={
@@ -24813,8 +24987,8 @@ return {
 			orbits={
 				[1]=6
 			},
-			x=14010.99775751,
-			y=7835.4237505729
+			x=14015.947504978,
+			y=7840.3734980412
 		},
 		[1599]={
 			nodes={
@@ -24823,8 +24997,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=14332.65775751,
-			y=7921.9737505729
+			x=14337.607504978,
+			y=7926.9234980412
 		},
 		[1600]={
 			nodes={
@@ -24833,8 +25007,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=7883.7312025516,
-			y=12821.769100546
+			x=7888.6809500199,
+			y=12826.718848015
 		},
 		[1601]={
 			nodes={
@@ -24843,8 +25017,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=14510.33775751,
-			y=7571.5037505729
+			x=14515.287504978,
+			y=7576.4534980412
 		},
 		[1602]={
 			nodes={
@@ -24853,8 +25027,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=14604.25775751,
-			y=7921.9737505729
+			x=14609.207504978,
+			y=7926.9234980412
 		},
 		[1603]={
 			nodes={
@@ -24863,8 +25037,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=14604.25775751,
-			y=8152.2037505729
+			x=14609.207504978,
+			y=8157.1534980412
 		},
 		[1604]={
 			nodes={
@@ -24873,8 +25047,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=14698.13775751,
-			y=7571.6137505729
+			x=14703.087504978,
+			y=7576.5634980412
 		},
 		[1605]={
 			nodes={
@@ -24883,8 +25057,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=8266.3112025516,
-			y=13156.799100546
+			x=8271.2609500199,
+			y=13161.748848015
 		},
 		[1606]={
 			nodes={
@@ -24893,8 +25067,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=14865.93775751,
-			y=7921.9737505729
+			x=14870.887504978,
+			y=7926.9234980412
 		},
 		[1607]={
 			nodes={
@@ -24903,8 +25077,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=8818.6112025516,
-			y=13230.029100546
+			x=8823.5609500199,
+			y=13234.978848015
 		},
 		[1608]={
 			nodes={
@@ -24913,8 +25087,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9314.5212025516,
-			y=12333.309100546
+			x=9319.4709500199,
+			y=12338.258848015
 		},
 		[1609]={
 			nodes={
@@ -24923,8 +25097,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9534.1712025516,
-			y=12751.159100546
+			x=9539.1209500199,
+			y=12756.108848015
 		},
 		[1610]={
 			nodes={
@@ -24933,8 +25107,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9549.6112025516,
-			y=12973.029100546
+			x=9554.5609500199,
+			y=12977.978848015
 		},
 		[1611]={
 			nodes={
@@ -24943,8 +25117,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9549.6112025516,
-			y=13230.029100546
+			x=9554.5609500199,
+			y=13234.978848015
 		},
 		[1612]={
 			nodes={
@@ -24953,8 +25127,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9549.6112025516,
-			y=13487.029100546
+			x=9554.5609500199,
+			y=13491.978848015
 		},
 		[1613]={
 			nodes={
@@ -24963,8 +25137,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9616.3212025516,
-			y=12375.639100546
+			x=9621.2709500199,
+			y=12380.588848015
 		},
 		[1614]={
 			nodes={
@@ -24973,8 +25147,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9625.0212025516,
-			y=12036.589100546
+			x=9629.9709500199,
+			y=12041.538848015
 		},
 		[1615]={
 			nodes={
@@ -24983,8 +25157,8 @@ return {
 			orbits={
 				[1]=6
 			},
-			x=9688.2912025516,
-			y=12636.769100546
+			x=9693.2409500199,
+			y=12641.718848015
 		},
 		[1616]={
 			nodes={
@@ -24993,8 +25167,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9850.4112025516,
-			y=12521.869100546
+			x=9855.3609500199,
+			y=12526.818848015
 		},
 		[1617]={
 			nodes={
@@ -25003,8 +25177,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9886.6612025516,
-			y=12162.199100546
+			x=9891.6109500199,
+			y=12167.148848015
 		},
 		[1618]={
 			nodes={
@@ -25013,8 +25187,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9893.7112025516,
-			y=12885.789100546
+			x=9898.6609500199,
+			y=12890.738848015
 		},
 		[1619]={
 			nodes={
@@ -25023,8 +25197,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=9942.6712025516,
-			y=11772.789100546
+			x=9947.6209500199,
+			y=11777.738848015
 		},
 		[1620]={
 			nodes={
@@ -25033,8 +25207,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=10074.361202552,
-			y=12761.739100546
+			x=10079.31095002,
+			y=12766.688848015
 		},
 		[1621]={
 			nodes={
@@ -25043,8 +25217,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=10115.831202552,
-			y=12357.719100546
+			x=10120.78095002,
+			y=12362.668848015
 		},
 		[1622]={
 			nodes={
@@ -25053,8 +25227,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=10251.191202552,
-			y=12701.699100546
+			x=10256.14095002,
+			y=12706.648848015
 		},
 		[1623]={
 			nodes={
@@ -25063,8 +25237,8 @@ return {
 			orbits={
 				[1]=0
 			},
-			x=10396.921202552,
-			y=12302.639100546
+			x=10401.87095002,
+			y=12307.588848015
 		}
 	},
 	jewelSlots={
@@ -25100,10 +25274,10 @@ return {
 		[30]=3367,
 		[31]=11184
 	},
-	["max_x"]=24237.612927058,
-	["max_y"]=24475.572859619,
-	["min_x"]=-23887.484495557,
-	["min_y"]=-24295.632110005,
+	["max_x"]=24239.344977865,
+	["max_y"]=24477.572859619,
+	["min_x"]=-23889.216546364,
+	["min_y"]=-24297.632110005,
 	nodeOverlay={
 		Keystone={
 			alloc="KeystoneFrameAllocated",

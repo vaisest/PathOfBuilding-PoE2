@@ -175,6 +175,10 @@ for i=1, alternatePassiveSkillDat.rowCount do
 	-- connected nodes
 	legionPassiveNode.out = {}
 	legionPassiveNode["in"] = {}
+	-- conquest roll inputs, the pool is in table order
+	local version = datFileRow.AlternateTreeVersionsKey
+	legionPassiveNode.version = type(version) == "number" and version or version._rowIndex - 1
+	legionPassiveNode.weight = datFileRow.SpawnWeight
 
 	data.nodes[i] = legionPassiveNode
 end
@@ -213,6 +217,23 @@ for i=1, alternatePassiveAdditionsDat.rowCount do
 
 	parseStats(datFileRow, legionPassiveAddition)
 	data.additions[i] = legionPassiveAddition
+end
+
+-- Desecrated "One Conquered Notable Passive Skill becomes X" targets, and the tree notable values that decide where they go
+data.overrides = { }
+data.overrideHashInputs = { }
+for passive in dat("PassiveSkills"):Rows() do
+	if passive.Id:match("^AbyssJewelHistoricOverrideNotable") then
+		local overrideNode = { id = passive.Id, hash = passive.PassiveSkillNodeId, dn = passive.Name, icon = passive.Icon, ["not"] = true, sd = { }, stats = { } }
+		local statRow = { StatsKeys = passive.Stats }
+		for idx = 1, #passive.Stats do
+			statRow["Stat"..idx] = { passive["Stat"..idx], passive["Stat"..idx] }
+		end
+		parseStats(statRow, overrideNode)
+		table.insert(data.overrides, overrideNode)
+	elseif passive.Notable and not passive.JewelSocket and #passive.ClassStart == 0 and not passive.Ascendancy then
+		data.overrideHashInputs[passive.PassiveSkillNodeId] = { #passive.Stats, passive.Stat2, passive.Stat3, passive.Stat5 }
+	end
 end
 
 utils.saveTableToFile("../Data/TimelessJewelData/LegionPassives.lua", data)
