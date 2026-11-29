@@ -69,6 +69,49 @@ Implicits: 0
 		assert.are.equal("Mystic Brew", build.spec.nodes[60138].dn)
 	end)
 
+	it("keeps the tribute of conquered attribute nodes chosen on character import", function()
+		local slotIndex
+		for index, nodeId in ipairs(build.latestTree.jewelSlots) do
+			if nodeId == 61834 then
+				slotIndex = index - 1
+			end
+		end
+		build.spec:AllocNode(build.spec.nodes[61834])
+		local attributeId
+		for nodeId, node in pairs(build.spec.tree.nodes[61834].nodesInRadius[4]) do
+			if node.isAttribute and build.spec.nodes[nodeId].path then
+				attributeId = nodeId
+				break
+			end
+		end
+		build.spec:AllocNode(build.spec.nodes[attributeId])
+		local hashes = { }
+		for nodeId in pairs(build.spec.allocNodes) do
+			table.insert(hashes, nodeId)
+		end
+
+		build.importTab:ImportPassiveTreeAndJewels({
+			class = "Witch2",
+			jewels = { {
+				id = "timeless", name = "Undying Hate", typeLine = "Timeless Jewel", baseType = "Timeless Jewel",
+				frameType = 3, ilvl = 0, identified = true, inventoryId = "PassiveJewels", x = slotIndex, y = 0,
+				properties = { { name = "Radius", values = { { "Very Large", 0 } } } },
+				explicitMods = { "Glorifying the defilement of 8205 souls in tribute to Amanamu", "Passives in radius are Conquered by the Abyssals" },
+			} },
+			passives = {
+				hashes = hashes,
+				specialisations = { },
+				skill_overrides = { [tostring(attributeId)] = { name = "Intelligence" } },
+				jewel_data = { },
+				quest_stats = { },
+			},
+		})
+
+		local node = build.spec.nodes[attributeId]
+		assert.are.equal("Intelligence", node.dn)
+		assert.are.equal(3, node.modList:Sum("BASE", nil, "Tribute"))
+	end)
+
 	it("leaves notables unchanged in other sockets", function()
 		socketJewel(61834, undyingHate({ "Glorifying the defilement of 8205 souls in tribute to Amanamu", "The socket-seed is 6015 (Socket 1)" }))
 

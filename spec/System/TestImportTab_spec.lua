@@ -99,6 +99,9 @@ describe("ImportTab", function()
 		assert.is_not_nil(templarStartPassive)
 		assert.is_nil(spec.tree.classNameMap.Templar)
 		assert.are.equals(61525, spec.tree.classStartNodeNameMap.Templar)
+		-- The socket's path must lead to the imported class start
+		spec:SelectClass(spec.tree.classNameMap.Witch)
+		spec:BuildAllDependsAndPaths()
 
 		local hashes = { socketNode.id, templarStartPassive.id }
 		for _, pathNode in ipairs(socketNode.path or { }) do
