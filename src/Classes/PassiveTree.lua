@@ -615,15 +615,27 @@ end
 
 -- Checks if a given image is present and downloads it from the given URL if it isn't there
 function PassiveTreeClass:LoadImage(imgName, data, ...)
-	local imgFile = io.open("TreeData/"..self.treeVersion.."/"..imgName, "r")
+	local imgFile = io.open("TreeData/"..self.treeVersion.."/"..imgName, "rb")
+	local header
 	if imgFile then
+		header = imgFile:read(24)
 		imgFile:close()
 	else
 		ConPrintf("Image '%s' not found...", imgName)
 	end
 	data.handle = NewImageHandle()
-	data.handle:Load("TreeData/"..self.treeVersion.."/"..imgName, ...)
-	data.width, data.height = data.handle:ImageSize()
+	-- PNGs are slow to decode, so load them asynchronously. ImageSize() would wait for the load to finish, so read the size from the header instead
+	-- PNG files start with an 8 byte signature, followed by the IHDR chunk which stores the width and height as big-endian uint32s at bytes 17-24
+	if header and header:sub(1, 8) == "\137PNG\r\n\26\n" then
+		data.handle:Load("TreeData/"..self.treeVersion.."/"..imgName, "ASYNC", ...)
+		local w1, w2, w3, w4, h1, h2, h3, h4 = header:byte(17, 24)
+		data.width = ((w1 * 256 + w2) * 256 + w3) * 256 + w4
+		data.height = ((h1 * 256 + h2) * 256 + h3) * 256 + h4
+	else
+		-- Asynchronously loaded DDS sheets can stay invisible after Restart() due to SimpleGraphic's frame elision
+		data.handle:Load("TreeData/"..self.treeVersion.."/"..imgName, ...)
+		data.width, data.height = data.handle:ImageSize()
+	end
 end
 
 -- Generate the quad used to render the line between the two given nodes
