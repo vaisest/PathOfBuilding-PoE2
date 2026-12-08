@@ -854,6 +854,25 @@ describe("TetsItemMods", function()
 		assert.are.equals(11, smallModList:Sum("BASE", nil, "Dex"))
 	end)
 
+	it("separates Staff and Quarterstaff conditions", function()
+		local function conditionsWith(base)
+			newBuild()
+			build.itemsTab:CreateDisplayItemFromRaw("New Item\n" .. base)
+			build.itemsTab:AddDisplayItem()
+			runCallback("OnFrame")
+			return build.calcsTab.mainEnv.player.modDB.conditions
+		end
+		local staff = conditionsWith("Ashen Staff")
+		assert.is_true(staff.UsingStaff)
+		assert.is_nil(staff.UsingQuarterstaff)
+		local quarterstaff = conditionsWith("Wrapped Quarterstaff")
+		assert.is_true(quarterstaff.UsingQuarterstaff)
+		assert.is_nil(quarterstaff.UsingStaff)
+
+		assert.are.equal("UsingStaff", modLib.parseMod("4% increased Cast Speed while wielding a Staff")[1][1].var)
+		assert.are.equal("UsingQuarterstaff", modLib.parseMod("30% increased Armour, Evasion and Energy Shield while wielding a Quarterstaff")[1][1].var)
+	end)
+
 	it("Blistering Bond with Avatar of Fire", function()
 		build.itemsTab:CreateDisplayItemFromRaw([[
 			Rarity: UNIQUE

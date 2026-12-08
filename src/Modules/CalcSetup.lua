@@ -709,10 +709,8 @@ local defaultAttackSlots = {
 
 local function getCharacterMeleeSkillClass(item)
 	if item and item.base then
-		if item.base.tags.buckler then
-			return "Buckler"
-		elseif item.base.weapon then
-			return item.base.subType or item.base.type
+		if item.base.weapon or item.type == "Buckler" then
+			return item.base.type
 		end
 	end
 	return "Unarmed"
@@ -2135,7 +2133,7 @@ function calcs.initEnv(build, mode, override, specEnv)
 						env.player.weaponData2 = copyTable(env.data.unarmedWeaponData[env.classId])
 						for i = 1, 2 do
 							env.player["weaponData" .. tostring(i)].asThoughUsing = env.player["weaponData" .. tostring(i)].asThoughUsing or { }
-							env.player["weaponData" .. tostring(i)].asThoughUsing["Staff"] = true
+							env.player["weaponData" .. tostring(i)].asThoughUsing["Warstaff"] = true
 						end
 						env.player.modDB.conditions["HollowPalm"] = true -- Had to add condition here because it was otherwise not recognized correctly when "DisableSkill" is processed
 						break

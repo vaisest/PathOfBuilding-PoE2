@@ -201,7 +201,7 @@ Prefix: LocalIncreasedBlockPercentage5
 Prefix: LocalIncreasedPhysicalDamageReductionRatingPercent5
 Prefix: IncreasedLife8
 ]],[[
-Evasion Shield
+Buckler
 Runeforged Desert Buckler
 Crafted: true
 Prefix: LocalIncreasedBlockPercentage5
@@ -704,7 +704,7 @@ Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],
 -- Warstaves
 [[
-Physical Staff
+Physical Quarterstaff
 Razor Quarterstaff
 Crafted: true
 Prefix: LocalIncreasedPhysicalDamagePercent5
@@ -714,7 +714,7 @@ Suffix: LocalIncreasedAttackSpeed3
 Suffix: LocalCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
-Elemental Staff
+Elemental Quarterstaff
 Razor Quarterstaff
 Crafted: true
 Prefix: LocalAddedFireDamageTwoHand8_
@@ -724,7 +724,7 @@ Suffix: LocalIncreasedAttackSpeed3
 Suffix: LocalCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
-Physical Staff
+Physical Quarterstaff
 Aegis Quarterstaff
 Crafted: true
 Prefix: LocalIncreasedPhysicalDamagePercent5
@@ -734,7 +734,7 @@ Suffix: LocalIncreasedAttackSpeed3
 Suffix: LocalCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
-Elemental Staff
+Elemental Quarterstaff
 Aegis Quarterstaff
 Crafted: true
 Prefix: LocalAddedFireDamageTwoHand8_
@@ -744,7 +744,7 @@ Suffix: LocalIncreasedAttackSpeed3
 Suffix: LocalCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
-Physical Staff
+Physical Quarterstaff
 Striking Quarterstaff
 Crafted: true
 Prefix: LocalIncreasedPhysicalDamagePercent5
@@ -754,7 +754,7 @@ Suffix: LocalIncreasedAttackSpeed3
 Suffix: LocalCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
-Elemental Staff
+Elemental Quarterstaff
 Striking Quarterstaff
 Crafted: true
 Prefix: LocalAddedFireDamageTwoHand8_
@@ -764,7 +764,7 @@ Suffix: LocalIncreasedAttackSpeed3
 Suffix: LocalCriticalStrikeChance3
 Suffix: GlobalMeleeSkillGemLevelTwoHandWeapon4
 ]],[[
-Elemental Staff
+Elemental Quarterstaff
 Bolting Quarterstaff
 Crafted: true
 Prefix: LocalAddedFireDamageTwoHand8_

@@ -3,7 +3,7 @@
 			return function(itemBases)
 
 itemBases["Fishing Rod"] = {
-	type = "Fishing Rod",
+	type = "FishingRod",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, fishing_rod = true, not_for_sale = true, twohand = true, },

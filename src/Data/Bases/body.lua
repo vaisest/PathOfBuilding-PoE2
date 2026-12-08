@@ -3849,6 +3849,7 @@ itemBases["Runemastered Garment"] = {
 
 itemBases["Golden Mantle"] = {
 	type = "Body Armour",
+	subType = "Armour/Evasion/Energy Shield",
 	quality = 20,
 	socketLimit = 4,
 	tags = { armour = true, body_armour = true, default = true, demigods = true, not_for_sale = true, str_dex_int_armour = true, },

@@ -2716,7 +2716,7 @@ function ItemsTabClass:IsItemValidForSlot(item, slotName, itemSet, flagState)
 		elseif weapon1Base.type == "Staff" and instrumentsOfPower then
 			return item.type == "Focus"
 		elseif weapon1Base == "Unarmed" or weapon1Base.tags.onehand or (giantsBlood and (weapon1Base.tags.axe or weapon1Base.tags.mace or weapon1Base.tags.sword)) then
-			return item.type == "Shield" or item.type == "Focus" or item.type == "Sceptre"
+			return item.type == "Shield" or item.type == "Buckler" or item.type == "Focus" or item.type == "Sceptre"
 					or (item.base.tags.one_hand_weapon and weapon1Base.type ~= "Wand" and weapon1Base.type ~= "Sceptre" and item.type ~= "Spear")
 					or (giantsBlood and (item.base.tags.axe or item.base.tags.mace or item.base.tags.sword))
 		end
@@ -2798,7 +2798,7 @@ function ItemsTabClass:CraftItem()
 				raritySel = 2
 			end
 		end
-		if base.base.type == "Transcendent Limb" then
+		if base.base.type == "IncursionLimb" then
 			raritySel = 1
 		end
 		if raritySel == 2 or raritySel == 3 then
@@ -2837,12 +2837,12 @@ function ItemsTabClass:CraftItem()
 	end
 	controls.typeLabel = new("LabelControl"):LabelControl({ "TOPRIGHT", nil, "TOPLEFT" }, { 50, 45, 0, 16 }, "^7Type:")
 	controls.type = new("DropDownControl"):DropDownControl({ "TOPLEFT", nil, "TOPLEFT" }, { 55, 45, 295, 18 }, self.build.data.itemBaseTypeList, function(index, value)
-		controls.base.list = self.build.data.itemBaseLists[self.build.data.itemBaseTypeList[index]]
+		controls.base.list = self.build.data.itemBaseLists[value.type]
 		controls.base.selIndex = 1
 	end)
 	controls.type.selIndex = self.lastCraftTypeSel or 1
 	controls.baseLabel = new("LabelControl"):LabelControl({ "TOPRIGHT", nil, "TOPLEFT" }, { 50, 70, 0, 16 }, "Base:")
-	controls.base = new("DropDownControl"):DropDownControl({ "TOPLEFT", nil, "TOPLEFT" }, { 55, 70, 200, 18 }, self.build.data.itemBaseLists[self.build.data.itemBaseTypeList[controls.type.selIndex]])
+	controls.base = new("DropDownControl"):DropDownControl({ "TOPLEFT", nil, "TOPLEFT" }, { 55, 70, 200, 18 }, self.build.data.itemBaseLists[self.build.data.itemBaseTypeList[controls.type.selIndex].type])
 	controls.base.selIndex = self.lastCraftBaseSel or 1
 	controls.base.tooltipFunc = function(tooltip, mode, index, value)
 		tooltip:Clear()
@@ -3455,9 +3455,8 @@ function ItemsTabClass:AddCustomModifierToDisplayItem()
 				return modA.level > modB.level
 			end)
 		elseif sourceId == "ESSENCE" then
-			local itemType = (self.displayItem.type == "Staff" and self.displayItem.base.subType) or self.displayItem.type
 			for _, essence in pairs(self.build.data.essences) do
-				local modId = essence.mods[itemType]
+				local modId = essence.mods[self.displayItem.type]
 				if modId then
 					local mod = self.displayItem.affixes[modId] or data.itemMods.Exclusive[modId]
 					if mod then -- passive_hash mods don't get described
@@ -3779,10 +3778,10 @@ function ItemsTabClass:AddItemTooltip(tooltip, item, slot, dbMode, maxWidth)
 	-- Find matching flavour entry and extract origin ONCE
 	local itemOrigin = nil
 	local flavourText = nil
-	if item.rarity == "UNIQUE" or item.rarity == "RELIC" or item.base.type == "Transcendent Limb" then
+	if item.rarity == "UNIQUE" or item.rarity == "RELIC" or item.base.type == "IncursionLimb" then
 		if main.showFlavourText then
 			local flavourTable
-			if item.base.type == "Transcendent Limb" then
+			if item.base.type == "IncursionLimb" then
 				flavourTable = flavourLookup["Transcendent Limb"]
 			else
 				flavourTable = flavourLookup[item.title]
@@ -3822,7 +3821,7 @@ function ItemsTabClass:AddItemTooltip(tooltip, item, slot, dbMode, maxWidth)
 	end
 
 	-- Combine base type with origin if available
-	local typeStr = base.weapon and self.build.data.weaponTypeInfo[base.type].label or base.type
+	local typeStr = self.build.data.itemClassNames[base.type]
 	if itemOrigin then
 		typeStr = itemOrigin .. " " .. typeStr
 		if itemOrigin == "Vaal" then

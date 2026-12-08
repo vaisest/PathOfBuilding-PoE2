@@ -25,13 +25,13 @@ describe("TestSocketables", function()
 		return names
 	end
 
-	local slotTypeTest = function(slotType, itemBase)
-		-- ConPrintf("Testing: %s", slotType)
+	local slotTypeTest = function(slotType, itemBase) return function()
 		local itemRaw = "Rarity: RARE\nTest\n" .. itemBase .. "\nSockets: S"
 
 		-- Create an ItemTab and add a socketable item to it
 		local item = new("Item"):Item(itemRaw)
 		local modRunes = extractNamesFromModRunes(item)
+		assert.is_true(next(modRunes) ~= nil, "No runes found for slot type: " .. slotType)
 
 		build.itemsTab:AddItem(item)
 		build.itemsTab:SetDisplayItem(item)
@@ -46,7 +46,7 @@ describe("TestSocketables", function()
 			end
 		end
 		assert.are.same(modRunes, itemTabRunes, "Rune list mismatch for slot type: " .. slotType)
-	end
+	end end
 
 	-- Note: Except for weapon/armour/caster,
 	--  "slotType" references the dat file ItemClasses.Id value as this is what dat file SoulCoresPerClass.ItemClass refs
@@ -66,6 +66,8 @@ describe("TestSocketables", function()
 	it("'Boots' runes appear in Items tab", slotTypeTest("boots", "Vaal Greaves"))
 
 	it("'Shield' runes appear in Items tab", slotTypeTest("shield", "Vaal Tower Shield"))
+
+	it("'Buckler' runes appear in Items tab", slotTypeTest("buckler", "Plated Buckler"))
 
 	it("'Focus' runes appear in Items tab", slotTypeTest("focus", "Hallowed Focus"))
 

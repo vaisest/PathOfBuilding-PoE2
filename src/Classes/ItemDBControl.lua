@@ -85,7 +85,12 @@ function ItemDBClass:LoadLeaguesAndTypes()
 	for leagueName in pairsSortByKey(leagueFlag) do
 		t_insert(self.leagueList, leagueName)
 	end
-	for type in pairsSortByKey(typeFlag) do
+	local types = { }
+	for type in pairs(typeFlag) do
+		t_insert(types, { label = data.itemClassNames[type] or type, type = type })
+	end
+	table.sort(types, function(a, b) return a.label < b.label end)
+	for _, type in ipairs(types) do
 		t_insert(self.typeList, type)
 	end
 	self.leaguesAndTypesLoaded = true
@@ -109,16 +114,11 @@ function ItemDBClass:DoesItemMatchFilters(item)
 				return false
 			end
 		elseif typeSel == 4 or typeSel == 5 then
-			local weaponInfo = self.itemsTab.build.data.weaponTypeInfo[item.type]
+			local weaponInfo = item.base.weapon and self.itemsTab.build.data.weaponTypeInfo[item.type]
 			if not (weaponInfo and weaponInfo.melee and ((typeSel == 4 and weaponInfo.oneHand) or (typeSel == 5 and not weaponInfo.oneHand))) then 
 				return false
 			end
-			if item.type == "Staff" then
-				if item.base.subType ~= "Warstaff" then
-					return false
-				end
-			end
-		elseif item.type ~= self.typeList[typeSel] then
+		elseif item.type ~= self.typeList[typeSel].type then
 			return false
 		end
 	end

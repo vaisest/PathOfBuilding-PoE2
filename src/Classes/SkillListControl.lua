@@ -232,6 +232,12 @@ function SkillListClass:GetRowIcon(column, index, socketGroup)
 		if slot == "Weapon 1 Swap" and weapon1SwapType == "Bow" then
 			slot = weapon1SwapType.." Swap"
 		end
+		if weapon2Type == "Buckler" then
+			weapon2Type = "Shield"
+		end
+		if weapon2SwapType == "Buckler" then
+			weapon2SwapType = "Shield"
+		end
 		if slot == "Weapon 2" and (weapon2Type == "Quiver" or weapon2Type == "Shield") then
 			slot = weapon2Type
 		end

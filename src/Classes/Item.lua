@@ -1101,7 +1101,7 @@ function ItemClass:ParseRaw(raw, rarity, highQuality)
 						self.affixes = (self.base.subType and data.itemMods[self.base.type..self.base.subType])
 								or data.itemMods[self.base.type]
 								or data.itemMods.Item
-						self.corruptible = self.base.type ~= "Flask" and self.base.type ~= "Charm" and self.base.type ~= "Transcendent Limb"
+						self.corruptible = self.base.type ~= "Flask" and self.base.type ~= "Charm" and self.base.type ~= "IncursionLimb"
 						self.requirements.str = self.base.req.str or 0
 						self.requirements.dex = self.base.req.dex or 0
 						self.requirements.int = self.base.req.int or 0
@@ -2376,13 +2376,8 @@ function ItemClass:GetModLineVariantCount(modLine)
 end
 
 function ItemClass:GetSocketedAugmentTypes()
-	local subType = self.base.subType and self.base.subType:lower()
-	local itemType = self.base.type:lower()
 	local baseType = self.base.weapon and "weapon" or self.base.armour and "armour" or (self.base.tags.wand or self.base.tags.staff or self.base.tags.sceptre) and "caster"
-	local specificType =
-		(subType == "warstaff" and "quarterstaff") or
-		(itemType == "shield" and subType == "evasion" and "buckler") or
-		itemType
+	local specificType = data.itemClassNames[self.base.type]:lower()
 
 	if self.socketedAugmentTypeOverride then
 		return "armour", self.socketedAugmentTypeOverride
@@ -2395,7 +2390,7 @@ end
 function ItemClass:GetPrimarySlot()
 	if self.base.weapon or self.base.type == "Wand" or self.base.type == "Sceptre" or self.base.type == "Staff" then
 		return "Weapon 1"
-	elseif self.type == "Quiver" or self.type == "Shield" then
+	elseif self.type == "Quiver" or self.type == "Shield" or self.type == "Buckler" then
 		return "Weapon 2"
 	elseif self.type == "Ring" then
 		return "Ring 1"

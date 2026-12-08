@@ -658,8 +658,7 @@ itemBases["Runemastered Glacial Fortress"] = {
 }
 
 itemBases["Leather Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, ezomyte_basetype = true, shield = true, },
@@ -669,8 +668,7 @@ itemBases["Leather Buckler"] = {
 	req = { },
 }
 itemBases["Wooden Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, ezomyte_basetype = true, shield = true, },
@@ -680,8 +678,7 @@ itemBases["Wooden Buckler"] = {
 	req = { level = 5, dex = 10, },
 }
 itemBases["Plated Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, ezomyte_basetype = true, shield = true, },
@@ -691,8 +688,7 @@ itemBases["Plated Buckler"] = {
 	req = { level = 11, dex = 18, },
 }
 itemBases["Iron Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, maraketh_basetype = true, shield = true, },
@@ -702,8 +698,7 @@ itemBases["Iron Buckler"] = {
 	req = { level = 16, dex = 25, },
 }
 itemBases["Ridged Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, maraketh_basetype = true, shield = true, },
@@ -713,8 +708,7 @@ itemBases["Ridged Buckler"] = {
 	req = { level = 22, dex = 33, },
 }
 itemBases["Spiked Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, maraketh_basetype = true, shield = true, },
@@ -724,8 +718,7 @@ itemBases["Spiked Buckler"] = {
 	req = { level = 26, dex = 38, },
 }
 itemBases["Ringed Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, vaal_basetype = true, },
@@ -735,8 +728,7 @@ itemBases["Ringed Buckler"] = {
 	req = { level = 33, dex = 48, },
 }
 itemBases["Edged Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, vaal_basetype = true, },
@@ -746,8 +738,7 @@ itemBases["Edged Buckler"] = {
 	req = { level = 39, dex = 56, },
 }
 itemBases["Laminate Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, karui_basetype = true, shield = true, },
@@ -757,8 +748,7 @@ itemBases["Laminate Buckler"] = {
 	req = { level = 45, dex = 64, },
 }
 itemBases["Pearl Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, karui_basetype = true, shield = true, },
@@ -768,8 +758,7 @@ itemBases["Pearl Buckler"] = {
 	req = { level = 50, dex = 71, },
 }
 itemBases["Ornate Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -779,8 +768,7 @@ itemBases["Ornate Buckler"] = {
 	req = { level = 52, dex = 74, },
 }
 itemBases["Array Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -790,8 +778,7 @@ itemBases["Array Buckler"] = {
 	req = { level = 55, dex = 78, },
 }
 itemBases["Aegis Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -801,8 +788,7 @@ itemBases["Aegis Buckler"] = {
 	req = { level = 65, dex = 91, },
 }
 itemBases["Oak Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -812,8 +798,7 @@ itemBases["Oak Buckler"] = {
 	req = { level = 45, dex = 64, },
 }
 itemBases["Painted Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -823,8 +808,7 @@ itemBases["Painted Buckler"] = {
 	req = { level = 48, dex = 69, },
 }
 itemBases["Coiled Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -834,8 +818,7 @@ itemBases["Coiled Buckler"] = {
 	req = { level = 51, dex = 73, },
 }
 itemBases["Spikeward Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -845,8 +828,7 @@ itemBases["Spikeward Buckler"] = {
 	req = { level = 54, dex = 77, },
 }
 itemBases["Jingling Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -856,8 +838,7 @@ itemBases["Jingling Buckler"] = {
 	req = { level = 59, dex = 83, },
 }
 itemBases["Bladeguard Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -867,8 +848,7 @@ itemBases["Bladeguard Buckler"] = {
 	req = { level = 61, dex = 86, },
 }
 itemBases["Ornate Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -878,8 +858,7 @@ itemBases["Ornate Buckler"] = {
 	req = { level = 65, dex = 91, },
 }
 itemBases["Gutspike Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -889,8 +868,7 @@ itemBases["Gutspike Buckler"] = {
 	req = { level = 70, dex = 99, },
 }
 itemBases["Ancient Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, shield = true, },
@@ -900,8 +878,7 @@ itemBases["Ancient Buckler"] = {
 	req = { level = 75, dex = 107, },
 }
 itemBases["Desert Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, karui_basetype = true, shield = true, },
@@ -911,8 +888,7 @@ itemBases["Desert Buckler"] = {
 	req = { level = 80, dex = 115, },
 }
 itemBases["Runeforged Leather Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, ezomyte_basetype = true, runeforged = true, shield = true, },
@@ -922,8 +898,7 @@ itemBases["Runeforged Leather Buckler"] = {
 	req = { },
 }
 itemBases["Runeforged Wooden Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, ezomyte_basetype = true, runeforged = true, shield = true, },
@@ -933,8 +908,7 @@ itemBases["Runeforged Wooden Buckler"] = {
 	req = { level = 5, dex = 10, },
 }
 itemBases["Runeforged Plated Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, ezomyte_basetype = true, runeforged = true, shield = true, },
@@ -944,8 +918,7 @@ itemBases["Runeforged Plated Buckler"] = {
 	req = { level = 11, dex = 18, },
 }
 itemBases["Runeforged Iron Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, maraketh_basetype = true, runeforged = true, shield = true, },
@@ -955,8 +928,7 @@ itemBases["Runeforged Iron Buckler"] = {
 	req = { level = 16, dex = 25, },
 }
 itemBases["Runeforged Ridged Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, maraketh_basetype = true, runeforged = true, shield = true, },
@@ -966,8 +938,7 @@ itemBases["Runeforged Ridged Buckler"] = {
 	req = { level = 22, dex = 33, },
 }
 itemBases["Runeforged Spiked Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, maraketh_basetype = true, runeforged = true, shield = true, },
@@ -977,8 +948,7 @@ itemBases["Runeforged Spiked Buckler"] = {
 	req = { level = 26, dex = 38, },
 }
 itemBases["Runeforged Ringed Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, vaal_basetype = true, },
@@ -988,8 +958,7 @@ itemBases["Runeforged Ringed Buckler"] = {
 	req = { level = 33, dex = 48, },
 }
 itemBases["Runeforged Edged Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, vaal_basetype = true, },
@@ -999,8 +968,7 @@ itemBases["Runeforged Edged Buckler"] = {
 	req = { level = 39, dex = 56, },
 }
 itemBases["Runeforged Laminate Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, karui_basetype = true, runeforged = true, shield = true, },
@@ -1010,8 +978,7 @@ itemBases["Runeforged Laminate Buckler"] = {
 	req = { level = 45, dex = 64, },
 }
 itemBases["Runeforged Pearl Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, karui_basetype = true, runeforged = true, shield = true, },
@@ -1021,8 +988,7 @@ itemBases["Runeforged Pearl Buckler"] = {
 	req = { level = 50, dex = 71, },
 }
 itemBases["Runeforged Ornate Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, },
@@ -1032,8 +998,7 @@ itemBases["Runeforged Ornate Buckler"] = {
 	req = { level = 52, dex = 74, },
 }
 itemBases["Runeforged Array Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, },
@@ -1043,8 +1008,7 @@ itemBases["Runeforged Array Buckler"] = {
 	req = { level = 55, dex = 78, },
 }
 itemBases["Runeforged Aegis Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, },
@@ -1054,8 +1018,7 @@ itemBases["Runeforged Aegis Buckler"] = {
 	req = { level = 65, dex = 91, },
 }
 itemBases["Runeforged Spikeward Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, },
@@ -1065,8 +1028,7 @@ itemBases["Runeforged Spikeward Buckler"] = {
 	req = { level = 54, dex = 77, },
 }
 itemBases["Runeforged Jingling Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, },
@@ -1076,8 +1038,7 @@ itemBases["Runeforged Jingling Buckler"] = {
 	req = { level = 59, dex = 83, },
 }
 itemBases["Runeforged Bladeguard Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, },
@@ -1087,8 +1048,7 @@ itemBases["Runeforged Bladeguard Buckler"] = {
 	req = { level = 61, dex = 86, },
 }
 itemBases["Runeforged Ornate Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, },
@@ -1098,8 +1058,7 @@ itemBases["Runeforged Ornate Buckler"] = {
 	req = { level = 65, dex = 91, },
 }
 itemBases["Runeforged Gutspike Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, },
@@ -1109,8 +1068,7 @@ itemBases["Runeforged Gutspike Buckler"] = {
 	req = { level = 70, dex = 99, },
 }
 itemBases["Runeforged Ancient Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, runeforged = true, shield = true, },
@@ -1120,8 +1078,7 @@ itemBases["Runeforged Ancient Buckler"] = {
 	req = { level = 75, dex = 107, },
 }
 itemBases["Runeforged Desert Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	socketLimit = 3,
 	tags = { armour = true, buckler = true, default = true, dex_armour = true, dex_shield = true, karui_basetype = true, runeforged = true, shield = true, },
@@ -1131,8 +1088,7 @@ itemBases["Runeforged Desert Buckler"] = {
 	req = { level = 80, dex = 115, },
 }
 itemBases["Runemastered Leather Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	hidden = true,
 	socketLimit = 3,
@@ -1143,8 +1099,7 @@ itemBases["Runemastered Leather Buckler"] = {
 	req = { level = 38, dex = 54, },
 }
 itemBases["Runemastered Wooden Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	hidden = true,
 	socketLimit = 3,
@@ -1155,8 +1110,7 @@ itemBases["Runemastered Wooden Buckler"] = {
 	req = { level = 38, dex = 54, },
 }
 itemBases["Runemastered Plated Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	hidden = true,
 	socketLimit = 3,
@@ -1167,8 +1121,7 @@ itemBases["Runemastered Plated Buckler"] = {
 	req = { level = 38, dex = 54, },
 }
 itemBases["Runemastered Iron Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	hidden = true,
 	socketLimit = 3,
@@ -1179,8 +1132,7 @@ itemBases["Runemastered Iron Buckler"] = {
 	req = { level = 38, dex = 54, },
 }
 itemBases["Runemastered Ridged Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	hidden = true,
 	socketLimit = 3,
@@ -1191,8 +1143,7 @@ itemBases["Runemastered Ridged Buckler"] = {
 	req = { level = 40, dex = 58, },
 }
 itemBases["Runemastered Spiked Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	hidden = true,
 	socketLimit = 3,
@@ -1203,8 +1154,7 @@ itemBases["Runemastered Spiked Buckler"] = {
 	req = { level = 40, dex = 58, },
 }
 itemBases["Runemastered Ornate Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	hidden = true,
 	socketLimit = 3,
@@ -1215,8 +1165,7 @@ itemBases["Runemastered Ornate Buckler"] = {
 	req = { level = 55, dex = 78, },
 }
 itemBases["Runemastered Array Buckler"] = {
-	type = "Shield",
-	subType = "Evasion",
+	type = "Buckler",
 	quality = 20,
 	hidden = true,
 	socketLimit = 3,
@@ -1717,7 +1666,7 @@ itemBases["Runemastered Venerable Defender"] = {
 	req = { level = 65, int = 107, },
 }
 itemBases["Runemastered Venerable Defender"] = {
-	type = "Shield",
+	type = "Buckler",
 	subType = "Armour/Evasion",
 	quality = 20,
 	hidden = true,

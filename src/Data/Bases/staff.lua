@@ -158,10 +158,8 @@ itemBases["Perching Staff"] = {
 	implicitModTypes = { },
 	req = { level = 65, int = 114, },
 }
-
 itemBases["Wrapped Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, ezomyte_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -170,8 +168,7 @@ itemBases["Wrapped Quarterstaff"] = {
 	req = { },
 }
 itemBases["Long Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, ezomyte_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -181,8 +178,7 @@ itemBases["Long Quarterstaff"] = {
 	req = { dex = 9, },
 }
 itemBases["Gothic Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, ezomyte_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -191,8 +187,7 @@ itemBases["Gothic Quarterstaff"] = {
 	req = { level = 11, dex = 18, int = 9, },
 }
 itemBases["Crackling Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, maraketh_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -201,8 +196,7 @@ itemBases["Crackling Quarterstaff"] = {
 	req = { level = 16, dex = 25, int = 12, },
 }
 itemBases["Crescent Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, maraketh_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -211,8 +205,7 @@ itemBases["Crescent Quarterstaff"] = {
 	req = { level = 20, dex = 30, int = 14, },
 }
 itemBases["Steelpoint Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, maraketh_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -221,8 +214,7 @@ itemBases["Steelpoint Quarterstaff"] = {
 	req = { level = 28, dex = 41, int = 18, },
 }
 itemBases["Slicing Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, vaal_basetype = true, warstaff = true, weapon = true, },
@@ -231,8 +223,7 @@ itemBases["Slicing Quarterstaff"] = {
 	req = { level = 33, dex = 47, int = 20, },
 }
 itemBases["Barrier Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, vaal_basetype = true, warstaff = true, weapon = true, },
@@ -242,8 +233,7 @@ itemBases["Barrier Quarterstaff"] = {
 	req = { level = 37, dex = 52, int = 22, },
 }
 itemBases["Hefty Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, karui_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -253,8 +243,7 @@ itemBases["Hefty Quarterstaff"] = {
 	req = { level = 45, dex = 63, int = 26, },
 }
 itemBases["Smooth Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, karui_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -263,8 +252,7 @@ itemBases["Smooth Quarterstaff"] = {
 	req = { level = 49, dex = 68, int = 28, },
 }
 itemBases["Anima Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -273,8 +261,7 @@ itemBases["Anima Quarterstaff"] = {
 	req = { level = 52, dex = 72, int = 29, },
 }
 itemBases["Graceful Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -283,8 +270,7 @@ itemBases["Graceful Quarterstaff"] = {
 	req = { level = 56, dex = 77, int = 31, },
 }
 itemBases["Wyrm Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -293,8 +279,7 @@ itemBases["Wyrm Quarterstaff"] = {
 	req = { level = 65, dex = 89, int = 36, },
 }
 itemBases["Reaching Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -304,8 +289,7 @@ itemBases["Reaching Quarterstaff"] = {
 	req = { level = 45, dex = 63, int = 26, },
 }
 itemBases["Barbarous Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -314,8 +298,7 @@ itemBases["Barbarous Quarterstaff"] = {
 	req = { level = 48, dex = 67, int = 27, },
 }
 itemBases["Arcing Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -324,8 +307,7 @@ itemBases["Arcing Quarterstaff"] = {
 	req = { level = 51, dex = 71, int = 29, },
 }
 itemBases["Waxing Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -334,8 +316,7 @@ itemBases["Waxing Quarterstaff"] = {
 	req = { level = 54, dex = 75, int = 30, },
 }
 itemBases["Bladed Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -344,8 +325,7 @@ itemBases["Bladed Quarterstaff"] = {
 	req = { level = 59, dex = 81, int = 33, },
 }
 itemBases["Guardian Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -355,8 +335,7 @@ itemBases["Guardian Quarterstaff"] = {
 	req = { level = 62, dex = 85, int = 34, },
 }
 itemBases["Sinister Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -365,8 +344,7 @@ itemBases["Sinister Quarterstaff"] = {
 	req = { level = 67, dex = 104, int = 41, },
 }
 itemBases["Lunar Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -375,8 +353,7 @@ itemBases["Lunar Quarterstaff"] = {
 	req = { level = 72, dex = 115, int = 46, },
 }
 itemBases["Striking Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -386,8 +363,7 @@ itemBases["Striking Quarterstaff"] = {
 	req = { level = 77, dex = 127, int = 50, },
 }
 itemBases["Bolting Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -396,8 +372,7 @@ itemBases["Bolting Quarterstaff"] = {
 	req = { level = 78, dex = 127, int = 50, },
 }
 itemBases["Aegis Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -407,8 +382,7 @@ itemBases["Aegis Quarterstaff"] = {
 	req = { level = 79, dex = 127, int = 50, },
 }
 itemBases["Razor Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -417,8 +391,7 @@ itemBases["Razor Quarterstaff"] = {
 	req = { level = 77, dex = 127, int = 50, },
 }
 itemBases["Skullcrusher Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, karui_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -428,8 +401,7 @@ itemBases["Skullcrusher Quarterstaff"] = {
 	req = { level = 75, dex = 127, int = 50, },
 }
 itemBases["Dreaming Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	socketLimit = 4,
 	tags = { default = true, karui_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
@@ -438,8 +410,7 @@ itemBases["Dreaming Quarterstaff"] = {
 	req = { level = 78, dex = 127, int = 50, },
 }
 itemBases["Warding Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	hidden = true,
 	socketLimit = 4,
@@ -450,8 +421,7 @@ itemBases["Warding Quarterstaff"] = {
 	req = { level = 65, dex = 127, int = 50, },
 }
 itemBases["Runemastered Warding Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	hidden = true,
 	socketLimit = 4,
@@ -462,8 +432,7 @@ itemBases["Runemastered Warding Quarterstaff"] = {
 	req = { level = 65, dex = 127, int = 50, },
 }
 itemBases["Runemastered Warding Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	hidden = true,
 	socketLimit = 4,
@@ -474,8 +443,7 @@ itemBases["Runemastered Warding Quarterstaff"] = {
 	req = { level = 65, dex = 127, int = 50, },
 }
 itemBases["Runemastered Warding Quarterstaff"] = {
-	type = "Staff",
-	subType = "Warstaff",
+	type = "Warstaff",
 	quality = 20,
 	hidden = true,
 	socketLimit = 4,

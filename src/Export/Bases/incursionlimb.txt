@@ -1,10 +1,7 @@
 -- Item data (c) Grinding Gear Games
 return function(itemBases)
 
-#type Transcendent Limb
-
-#subType Transcendent Arm
+#subTypeFrom class
 #baseMatch Metadata/Items/Incursion/Arm%d+
-#subType Transcendent Leg
 #baseMatch Metadata/Items/Incursion/Leg%d+
 end

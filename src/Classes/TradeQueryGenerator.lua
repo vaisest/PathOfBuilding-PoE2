@@ -22,10 +22,11 @@ local tradeCategoryNames = {
 	["Gloves"] = { "Gloves: Armour", "Gloves: Armour/Energy Shield", "Gloves: Armour/Evasion", "Gloves: Armour/Evasion/Energy Shield", "Gloves: Energy Shield", "Gloves: Evasion", "Gloves: Evasion/Energy Shield" },
 	["Boots"] = { "Boots", "Boots: Armour", "Boots: Armour/Energy Shield", "Boots: Armour/Evasion", "Boots: Armour/Evasion/Energy Shield", "Boots: Energy Shield", "Boots: Evasion", "Boots: Evasion/Energy Shield" },
 	["Quiver"] = { "Quiver" },
-	["Shield"] = { "Shield", "Shield: Armour", "Shield: Armour/Energy Shield", "Shield: Armour/Evasion", "Shield: Evasion" },
+	["Shield"] = { "Shield", "Shield: Armour", "Shield: Armour/Energy Shield", "Shield: Armour/Evasion" },
+	["Buckler"] = { "Buckler" },
 	["Focus"] = { "Focus" },
 	["1HWeapon"] = { "One Hand Mace", "Wand", "Sceptre", "Flail", "Spear" },
-	["2HWeapon"] = { "Staff", "Staff: Warstaff", "Two Hand Mace", "Crossbow", "Bow", "Talisman" },
+	["2HWeapon"] = { "Staff", "Warstaff", "Two Hand Mace", "Crossbow", "Bow", "Talisman" },
 	-- ["1HAxe"] = { "One Hand Axe" },
 	-- ["1HSword"] = { "One Hand Sword", "Thrusting One Hand Sword" },
 	["1HMace"] = { "One Hand Mace" },
@@ -35,13 +36,13 @@ local tradeCategoryNames = {
 	-- ["Claw"] = { "Claw" },
 	["Talisman"] = { "Talisman" },
 	["Staff"] = { "Staff" },
-	["Quarterstaff"] = { "Staff: Warstaff" },
+	["Quarterstaff"] = { "Warstaff" },
 	["Bow"] = { "Bow" },
 	["Crossbow"] = { "Crossbow"},
 	-- ["2HAxe"] = { "Two Hand Axe" },
 	-- ["2HSword"] = { "Two Hand Sword" },
 	["2HMace"] = { "Two Hand Mace" },
-	-- ["FishingRod"] = { "Fishing Rod" },
+	-- ["FishingRod"] = { "FishingRod" },
 	["BaseJewel"] = { "Jewel" },
 	["RadiusJewel"] = { "Jewel: Radius" },
 	["AnyJewel"] = { "Jewel", "Jewel: Radius" },
@@ -128,7 +129,7 @@ end
 
 local function canModSpawnForItemCategory(mod, names)
 	for _, name in pairs(tradeCategoryNames[names]) do
-		for _, tags in ipairs(tradeCategoryTags[name]) do
+		for _, tags in ipairs(tradeCategoryTags[name] or { }) do
 			for i, key in ipairs(mod.weightKey) do
 				if tags[key] then
 					if mod.weightVal[i] > 0 then
@@ -474,8 +475,7 @@ function TradeQueryGeneratorClass:InitMods()
 		if name:find("Perfect") and not (name == "Metadata/Items/Currency/CurrencyPerfectEssenceAttribute") then
 			for itemType, modName in pairs(essence.mods) do
 				local mask = {}
-				local itemType = itemType == "Warstaff" and "Quarterstaff" or itemType
-				mask[itemType] = true
+				mask[data.itemClassNames[itemType] or itemType] = true
 				self:ProcessMod(data.itemMods.Item[modName], regularItemMask, mask)
 			end
 		end
@@ -519,7 +519,7 @@ function TradeQueryGeneratorClass:InitMods()
 
 	-- implicit mods
 	for baseName, entry in pairsSortByKey(data.itemBases) do
-		if entry.implicit ~= nil and entry.type ~= "Transcendent Limb" then
+		if entry.implicit ~= nil and entry.type ~= "IncursionLimb" then
 			local mod = { type = "Implicit" }
 			for modLine in string.gmatch(entry.implicit, "([^".."\n".."]+)") do
 				t_insert(mod, modLine)
@@ -580,7 +580,7 @@ function TradeQueryGeneratorClass:InitMods()
 				if slotType == "weapon" then
 					self:ProcessMod(mod, regularItemMask, { ["1HWeapon"] = true, ["2HWeapon"] = true, ["1HMace"] = true, ["Claw"] = true, ["Quarterstaff"] = true, ["Bow"] = true, ["2HMace"] = true, ["Crossbow"] = true, ["Spear"] = true, ["Flail"] = true, ["Talisman"] = true  })
 				elseif slotType == "armour" then
-					self:ProcessMod(mod, regularItemMask, { ["Shield"] = true, ["Chest"] = true, ["Helmet"] = true, ["Gloves"] = true, ["Boots"] = true, ["Focus"] = true })
+					self:ProcessMod(mod, regularItemMask, { ["Shield"] = true, ["Buckler"] = true, ["Chest"] = true, ["Helmet"] = true, ["Gloves"] = true, ["Boots"] = true, ["Focus"] = true })
 				elseif slotType == "caster" then
 					self:ProcessMod(mod, regularItemMask, { ["Wand"] = true, ["Staff"] = true })
 				else
@@ -588,8 +588,7 @@ function TradeQueryGeneratorClass:InitMods()
 					local matchedCategories = {}
 					for category, categoryOptions in pairs(tradeCategoryNames) do
 						for _, opt in ipairs(categoryOptions) do
-							-- warstaves have inconsistent naming and need special handling
-							if opt:lower() == slotType or ((opt == "Staff: Warstaff") and (slotType == "warstaff")) then
+							if opt:lower() == slotType or (data.itemClassNames[opt] or ""):lower() == slotType then
 								matchedCategories[category] = true
 							end
 						end

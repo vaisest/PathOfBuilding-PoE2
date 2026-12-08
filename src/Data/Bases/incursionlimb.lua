@@ -2,9 +2,8 @@
 -- Item data (c) Grinding Gear Games
 			return function(itemBases)
 
-
 itemBases["Guarding Arm"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Arm",
 	tags = { default = true, },
 	implicit = "(8-12)% increased Block chance",
@@ -12,7 +11,7 @@ itemBases["Guarding Arm"] = {
 	req = { },
 }
 itemBases["Combat Arm"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Arm",
 	tags = { default = true, },
 	implicit = "(6-10)% increased Attack Speed",
@@ -20,7 +19,7 @@ itemBases["Combat Arm"] = {
 	req = { },
 }
 itemBases["Caster Arm"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Arm",
 	tags = { default = true, },
 	implicit = "(6-10)% increased Cast Speed",
@@ -28,7 +27,7 @@ itemBases["Caster Arm"] = {
 	req = { },
 }
 itemBases["Decrepifying Arm"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Arm",
 	tags = { default = true, },
 	implicit = "(12-16)% increased Curse Magnitudes",
@@ -36,7 +35,7 @@ itemBases["Decrepifying Arm"] = {
 	req = { },
 }
 itemBases["Deflective Arm"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Arm",
 	tags = { default = true, },
 	implicit = "(6-10)% increased Deflection Rating",
@@ -44,7 +43,7 @@ itemBases["Deflective Arm"] = {
 	req = { },
 }
 itemBases["Commanding Arm"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Arm",
 	tags = { default = true, },
 	implicit = "(15-25)% increased Presence Area of Effect",
@@ -52,7 +51,7 @@ itemBases["Commanding Arm"] = {
 	req = { },
 }
 itemBases["Evasive Leg"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Leg",
 	tags = { default = true, },
 	implicit = "(20-30)% increased Evasion Rating",
@@ -60,7 +59,7 @@ itemBases["Evasive Leg"] = {
 	req = { },
 }
 itemBases["Sprinters Leg"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Leg",
 	tags = { default = true, },
 	implicit = "(6-10)% increased Movement Speed while Sprinting",
@@ -68,7 +67,7 @@ itemBases["Sprinters Leg"] = {
 	req = { },
 }
 itemBases["Sturdy Leg"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Leg",
 	tags = { default = true, },
 	implicit = "(15-25)% increased Stun Threshold",
@@ -76,7 +75,7 @@ itemBases["Sturdy Leg"] = {
 	req = { },
 }
 itemBases["Surefooted Leg"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Leg",
 	tags = { default = true, },
 	implicit = "(5-10)% reduced Movement Speed Penalty from using Skills while moving",
@@ -84,7 +83,7 @@ itemBases["Surefooted Leg"] = {
 	req = { },
 }
 itemBases["Calm Leg"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Leg",
 	tags = { default = true, },
 	implicit = "(20-30)% increased Mana Regeneration Rate while moving",
@@ -92,7 +91,7 @@ itemBases["Calm Leg"] = {
 	req = { },
 }
 itemBases["Restorative Leg"] = {
-	type = "Transcendent Limb",
+	type = "IncursionLimb",
 	subType = "Transcendent Leg",
 	tags = { default = true, },
 	implicit = "(6-10)% of Damage taken Recouped as Life",

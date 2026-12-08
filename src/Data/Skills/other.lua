@@ -130,7 +130,7 @@ skills["AcidicConcoctionPlayer"] = {
 	description = "Consume charges from your Mana Flask to throw a flask that explodes, dealing Physical Attack damage in an area. The thrown flask Consumes Poison on Hit to cause an acidic burst. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Area] = true, [SkillType.Projectile] = true, [SkillType.UsableWhileMoving] = true, [SkillType.ProjectileNoCollision] = true, [SkillType.Physical] = true, [SkillType.GroundTargetedProjectile] = true, },
 	weaponTypes = {
-		["None"] = true,
+		["Unarmed"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -1519,11 +1519,11 @@ skills["ArchonOfChayulaPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -1656,11 +1656,11 @@ skills["ArchonOfChayulaTornadoPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 0,
 	qualityStats = {
@@ -2498,7 +2498,7 @@ skills["BleedingConcoctionPlayer"] = {
 	description = "Consume charges from your Mana Flask to throw a flask that explodes, dealing Physical Attack damage in an area and Aggravating Bleeding on Enemies hit. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Area] = true, [SkillType.Projectile] = true, [SkillType.Physical] = true, [SkillType.UsableWhileMoving] = true, [SkillType.ProjectileNoCollision] = true, [SkillType.GroundTargetedProjectile] = true, },
 	weaponTypes = {
-		["None"] = true,
+		["Unarmed"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -4165,7 +4165,7 @@ skills["CrushingFearPlayer"] = {
 	description = "Dash to an enemy and Strike them, Culling enemies if their life is low enough. When this skill kills an enemy you draw out their final fears, crushing them to create a shockwave. Enemies around you that can be Culled will be highlighted.",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.Melee] = true, [SkillType.Area] = true, [SkillType.Physical] = true, [SkillType.Chaos] = true, [SkillType.MeleeSingleTarget] = true, [SkillType.GeneratesCharges] = true, [SkillType.Palm] = true, },
 	weaponTypes = {
-		["Staff"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -5932,7 +5932,7 @@ skills["ExplosiveConcoctionPlayer"] = {
 	description = "Consume charges from your Mana Flask to throw a flask that explodes, dealing Fire Attack damage in an area. Additional smaller flasks are thrown at nearby Ignited Enemies. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Area] = true, [SkillType.Projectile] = true, [SkillType.Fire] = true, [SkillType.UsableWhileMoving] = true, [SkillType.ProjectileNoCollision] = true, [SkillType.GroundTargetedProjectile] = true, },
 	weaponTypes = {
-		["None"] = true,
+		["Unarmed"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -6864,11 +6864,11 @@ skills["TriggeredFistOfKalguurPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -6989,16 +6989,16 @@ skills["FragmentsOfThePastPlayer"] = {
 		["Crossbow"] = true,
 		["Dagger"] = true,
 		["Flail"] = true,
-		["None"] = true,
 		["One Hand Axe"] = true,
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Unarmed"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -7442,7 +7442,7 @@ skills["FulminatingConcoctionPlayer"] = {
 	description = "Consume charges from your Mana Flask to throw a flask that explodes, dealing Lightning Attack damage in an area with high chance to Shock. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Area] = true, [SkillType.Projectile] = true, [SkillType.Lightning] = true, [SkillType.UsableWhileMoving] = true, [SkillType.ProjectileNoCollision] = true, [SkillType.GroundTargetedProjectile] = true, },
 	weaponTypes = {
-		["None"] = true,
+		["Unarmed"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -7699,7 +7699,7 @@ skills["GelidPalmPlayer"] = {
 	description = "When you Hit with Unarmed Melee Attacks, projects icy wind which deal Unarmed Attack damage to all surrounding enemies and destroy Ice Crystals.",
 	skillTypes = { [SkillType.Buff] = true, [SkillType.HasReservation] = true, [SkillType.Area] = true, [SkillType.Cold] = true, [SkillType.Attack] = true, [SkillType.OngoingSkill] = true, [SkillType.Persistent] = true, [SkillType.NoAttackOrCastTime] = true, [SkillType.AttackInPlace] = true, },
 	weaponTypes = {
-		["None"] = true,
+		["Unarmed"] = true,
 	},
 	castTime = 0,
 	qualityStats = {
@@ -8625,11 +8625,11 @@ skills["HollowFocusPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -8829,11 +8829,11 @@ skills["MetaHollowFormPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -9091,10 +9091,10 @@ skills["HollowResonancePlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -10690,11 +10690,11 @@ skills["ManifestWeaponPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 0,
 	qualityStats = {
@@ -12636,6 +12636,9 @@ skills["ParryPlayer"] = {
 	color = 4,
 	description = "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
 	skillTypes = { [SkillType.RequiresBuckler] = true, [SkillType.UsableWhileMoving] = true, [SkillType.Attack] = true, [SkillType.Melee] = true, [SkillType.Physical] = true, [SkillType.Channel] = true, [SkillType.Duration] = true, [SkillType.ActiveBlock] = true, },
+	requiredItemTypes = {
+		["Buckler"] = true,
+	},
 	castTime = 1,
 	qualityStats = {
 	},
@@ -13146,7 +13149,7 @@ skills["MeleeQuarterstaffPlayer"] = {
 	description = "Strike with your Quarterstaff.",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.MeleeSingleTarget] = true, [SkillType.Melee] = true, [SkillType.Area] = true, [SkillType.AttackInPlace] = true, },
 	weaponTypes = {
-		["Staff"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -13274,11 +13277,11 @@ skills["RainOfBladesPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -13405,11 +13408,11 @@ skills["RainOfBladesTriggeredPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -13532,6 +13535,9 @@ skills["ShieldBlockPlayer"] = {
 	color = 4,
 	description = "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.",
 	skillTypes = { [SkillType.Channel] = true, [SkillType.RequiresShield] = true, [SkillType.UsableWhileMoving] = true, [SkillType.Attack] = true, [SkillType.Area] = true, [SkillType.Physical] = true, [SkillType.Melee] = true, [SkillType.ActiveBlock] = true, },
+	requiredItemTypes = {
+		["Shield"] = true,
+	},
 	castTime = 1,
 	qualityStats = {
 	},
@@ -15632,7 +15638,7 @@ skills["ShatteringConcoctionPlayer"] = {
 	description = "Consume charges from your Mana Flask to throw a flask that explodes, dealing Cold Attack damage in an area and inflicting Exposure. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Area] = true, [SkillType.Projectile] = true, [SkillType.Cold] = true, [SkillType.UsableWhileMoving] = true, [SkillType.ProjectileNoCollision] = true, [SkillType.GroundTargetedProjectile] = true, },
 	weaponTypes = {
-		["None"] = true,
+		["Unarmed"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -16400,16 +16406,16 @@ skills["SmashToSmithereensPlayer"] = {
 		["Crossbow"] = true,
 		["Dagger"] = true,
 		["Flail"] = true,
-		["None"] = true,
 		["One Hand Axe"] = true,
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Unarmed"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -16532,6 +16538,10 @@ skills["NightfallSoaringMidnightPlayer"] = {
 	color = 4,
 	description = "Hurl your Shield as a Projectile which Returns to you at the end of its flight. While the Shield is in flight, this skill is replaced with Embrace the Fall. This skill's cooldown is skipped if you catch the Shield as it Returns, or destroy an Ice Crystal with the Embrace the Fall.",
 	skillTypes = { [SkillType.ManualCooldownConsumption] = true, [SkillType.Cooldown] = true, [SkillType.Attack] = true, [SkillType.Area] = true, [SkillType.Projectile] = true, [SkillType.RequiresShield] = true, [SkillType.Travel] = true, [SkillType.Physical] = true, [SkillType.Cold] = true, [SkillType.NonWeaponAttack] = true, },
+	requiredItemTypes = {
+		["Shield"] = true,
+		["Thrown Shield"] = true,
+	},
 	castTime = 1,
 	qualityStats = {
 		{ "projectile_base_number_of_targets_to_pierce", 0.1, {  } },
@@ -16667,6 +16677,10 @@ skills["NightfallEmbraceTheFallPlayer"] = {
 	fromItem = true,
 	description = "Teleport to your thrown Shield, appearing in the air and Slamming it into the ground to deal damage in an area. Destroying an Ice Crystal with this skill skips the cooldown of Soaring Midnight.",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.Area] = true, [SkillType.Projectile] = true, [SkillType.Travel] = true, [SkillType.Physical] = true, [SkillType.Cold] = true, [SkillType.NonWeaponAttack] = true, [SkillType.Slam] = true, [SkillType.Melee] = true, [SkillType.RequiresOffHandNotWeapon] = true, },
+	requiredItemTypes = {
+		["Shield"] = true,
+		["Thrown Shield"] = true,
+	},
 	castTime = 1,
 	qualityStats = {
 	},
@@ -18176,10 +18190,10 @@ skills["TemperWeaponPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1.125,
 	qualityStats = {
@@ -18315,10 +18329,10 @@ skills["TemperWeaponCombustionPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 0,
 	qualityStats = {
@@ -18558,6 +18572,9 @@ skills["TheStarsAnswerPlayer"] = {
 	color = 4,
 	description = "Leash the stars themselves by leveraging your vast magical power, repeatedly Triggering Starfall targeting an enemy in an area around you, or a random location in that area if no enemies can be targeted.",
 	skillTypes = { [SkillType.Spell] = true, [SkillType.Buff] = true, [SkillType.Duration] = true, [SkillType.UsableWhileMoving] = true, [SkillType.Area] = true, [SkillType.Cold] = true, [SkillType.Physical] = true, [SkillType.UsableWhileShapeshifted] = true, },
+	requiredItemTypes = {
+		["Wand"] = true,
+	},
 	castTime = 2,
 	qualityStats = {
 	},
@@ -18681,6 +18698,9 @@ skills["TheStarsAnswerCometPlayer"] = {
 	fromItem = true,
 	description = "A star falls at a targeted location, dealing area damage on impact. Larger stars leave Chilled Ground for a short duration.",
 	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggered] = true, [SkillType.Triggerable] = true, [SkillType.InbuiltTrigger] = true, [SkillType.Area] = true, [SkillType.Cold] = true, [SkillType.Physical] = true, [SkillType.Damage] = true, },
+	requiredItemTypes = {
+		["Wand"] = true,
+	},
 	castTime = 0,
 	qualityStats = {
 		{ "base_skill_area_of_effect_+%", 1, {  } },
@@ -20008,16 +20028,16 @@ skills["VividStampedePlayer"] = {
 		["Crossbow"] = true,
 		["Dagger"] = true,
 		["Flail"] = true,
-		["None"] = true,
 		["One Hand Axe"] = true,
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Unarmed"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 0,
 	qualityStats = {
@@ -20151,16 +20171,16 @@ skills["VoidIllusionPlayer"] = {
 		["Crossbow"] = true,
 		["Dagger"] = true,
 		["Flail"] = true,
-		["None"] = true,
 		["One Hand Axe"] = true,
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Talisman"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Unarmed"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 0,
 	qualityStats = {
@@ -20401,10 +20421,10 @@ skills["VoltaicBarrierPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {
@@ -20540,10 +20560,10 @@ skills["VoltaicBarrierTriggeredChainLightningPlayer"] = {
 		["One Hand Mace"] = true,
 		["One Hand Sword"] = true,
 		["Spear"] = true,
-		["Staff"] = true,
 		["Two Hand Axe"] = true,
 		["Two Hand Mace"] = true,
 		["Two Hand Sword"] = true,
+		["Warstaff"] = true,
 	},
 	castTime = 1,
 	qualityStats = {

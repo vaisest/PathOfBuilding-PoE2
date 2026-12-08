@@ -1,13 +1,8 @@
 -- Item data (c) Grinding Gear Games
 return function(itemBases)
 
-#type Staff
 #socketLimit 4
 #baseMatch BaseType Metadata/Items/Staves/AbstractStaff
-
-#type Staff
-#subType Warstaff
-#socketLimit 4
 #baseMatch Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff%d+
 #baseMatch Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique
 end

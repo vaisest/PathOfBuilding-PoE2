@@ -270,14 +270,18 @@ local function doActorAttribsConditions(env, actor)
 	local condList = modDB.conditions
 
 	-- Set conditions
-	if (actor.itemList["Weapon 2"] and actor.itemList["Weapon 2"].type == "Shield") then
+	if actor.itemList["Weapon 2"] and (actor.itemList["Weapon 2"].type == "Shield" or actor.itemList["Weapon 2"].type == "Buckler") then
 		condList["UsingShield"] = true
 	elseif (actor.itemList["Weapon 2"] and actor.itemList["Weapon 2"].type == "Focus") then
 		condList["UsingFocus"] = true
 	elseif not actor.itemList["Weapon 2"] then
 		condList["OffHandIsEmpty"] = true
 	end
-	if actor.weaponData1.type == "None" then
+	-- Caster staves have no weapon data, so they aren't covered by the weapon type conditions below
+	if actor.itemList["Weapon 1"] and actor.itemList["Weapon 1"].type == "Staff" then
+		condList["UsingStaff"] = true
+	end
+	if actor.weaponData1.type == "Unarmed" then
 		condList["Unarmed"] = true
 		if not actor.itemList["Weapon 2"] and not actor.itemList["Gloves"] then
 			condList["Unencumbered"] = true
@@ -323,7 +327,7 @@ local function doActorAttribsConditions(env, actor)
 		end
 	end
 	if actor.weaponData2.type then
-		if actor.weaponData2.type ~= "None" then
+		if actor.weaponData2.type ~= "Unarmed" then
 			local info = env.data.weaponTypeInfo[actor.weaponData2.type]
 			condList["Using"..info.flag] = true
 			if actor.weaponData2.countsAsAll1H then
@@ -360,7 +364,7 @@ local function doActorAttribsConditions(env, actor)
 		if (actor.weaponData1.type == "Dagger" or actor.weaponData1.countsAsAll1H) and (actor.weaponData2.type == "Dagger" or actor.weaponData2.countsAsAll1H) then
 			condList["DualWieldingDaggers"] = true
 		end
-		if (env.data.weaponTypeInfo[actor.weaponData1.type].label or actor.weaponData1.type) ~= (env.data.weaponTypeInfo[actor.weaponData2.type].label or actor.weaponData2.type) then
+		if actor.weaponData1.type ~= actor.weaponData2.type then
 			local info1 = env.data.weaponTypeInfo[actor.weaponData1.type]
 			local info2 = env.data.weaponTypeInfo[actor.weaponData2.type]
 			if info1.oneHand and info2.oneHand then

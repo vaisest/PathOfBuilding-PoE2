@@ -30,25 +30,37 @@ local function cleanAndSplit(str) -- Same as in Flavour Text exporter.
 	return lines
 end
 
-local weaponClassMap = {
-	["Claw"] = "Claw",
-	["Dagger"] = "Dagger",
-	["One Hand Sword"] = "One Hand Sword",
-	["Thrusting One Hand Sword"] = "Thrusting One Hand Sword",
-	["One Hand Axe"] = "One Hand Axe",
-	["One Hand Mace"] = "One Hand Mace",
-	["Bow"] = "Bow",
-	["Crossbow"] = "Crossbow",
-	["Fishing Rod"] = "Fishing Rod",
-	["Warstaff"] = "Staff",
-	["Two Hand Sword"] = "Two Hand Sword",
-	["Two Hand Axe"] = "Two Hand Axe",
-	["Two Hand Mace"] = "Two Hand Mace",
-	["Unarmed"] = "None",
-	["Flail"] = "Flail",
-	["Spear"] = "Spear",
-	["Talisman"] = "Talisman",
-}
+local weaponClasses = { ["Unarmed"] = true }
+for row in dat("WeaponClasses"):Rows() do
+	weaponClasses[row.ItemClass.Id] = true
+end
+
+-- Skill weapon restrictions can also list non-weapon classes (Shield, Buckler, Wand).
+-- A restriction is satisfied by any one class, so those are only kept when no weapon class is listed.
+local function writeWeaponRestriction(out, restriction)
+	local weaponTypes = { }
+	local requiredItemTypes = { }
+	for _, class in ipairs(restriction and restriction.WeaponClass or { }) do
+		local id = class.ItemClass.Id
+		if weaponClasses[id] then
+			weaponTypes[id] = true
+		else
+			requiredItemTypes[id] = true
+		end
+	end
+	if next(weaponTypes) then
+		requiredItemTypes = { }
+	end
+	for _, field in ipairs({ { "weaponTypes", weaponTypes }, { "requiredItemTypes", requiredItemTypes } }) do
+		if next(field[2]) then
+			out:write('\t', field[1], ' = {\n')
+			for type in pairsSortByKey(field[2]) do
+				out:write('\t\t["', type, '"] = true,\n')
+			end
+			out:write('\t},\n')
+		end
+	end
+end
 
 local gems = { }
 local trueGemNames = { }
@@ -375,20 +387,8 @@ directiveTable.skill = function(state, args, out)
 		if granted.IgnoreMinionTypes then
 			out:write('\tignoreMinionTypes = true,\n')
 		end
-		local weaponTypes = { }
-		if granted.WeaponRestrictions[1] and not granted.IsSupport then
-			for _, class in ipairs(granted.WeaponRestrictions[1].WeaponClass) do
-				if weaponClassMap[class.ItemClass.Id] then
-					weaponTypes[weaponClassMap[class.ItemClass.Id]] = true
-				end
-			end
-		end
-		if next(weaponTypes) then
-			out:write('\tweaponTypes = {\n')
-			for type in pairsSortByKey(weaponTypes) do
-				out:write('\t\t["', type, '"] = true,\n')
-			end
-			out:write('\t},\n')
+		if not granted.IsSupport then
+			writeWeaponRestriction(out, granted.WeaponRestrictions[1])
 		end
 	else
 		if #granted.ActiveSkill.Description > 0 then
@@ -411,21 +411,7 @@ directiveTable.skill = function(state, args, out)
 			end
 			out:write('},\n')
 		end
-		local weaponTypes = { }
-		if granted.ActiveSkill.WeaponRestrictions then
-			for _, class in ipairs(granted.ActiveSkill.WeaponRestrictions.WeaponClass) do
-				if weaponClassMap[class.ItemClass.Id] then
-					weaponTypes[weaponClassMap[class.ItemClass.Id]] = true
-				end
-			end
-		end
-		if next(weaponTypes) then
-			out:write('\tweaponTypes = {\n')
-			for type in pairsSortByKey(weaponTypes) do
-				out:write('\t\t["', type, '"] = true,\n')
-			end
-			out:write('\t},\n')
-		end
+		writeWeaponRestriction(out, granted.ActiveSkill.WeaponRestrictions)
 		if granted.ActiveSkill.SkillTotem < 25 then
 			out:write('\tskillTotemId = ', granted.ActiveSkill.SkillTotem, ',\n')
 		end
@@ -973,7 +959,7 @@ for skillGem in dat("SkillGems"):Rows() do
 					table.insert(weaponRequirement, escapeGGGString(gemEffect.GrantedEffect.ActiveSkill.WeaponRestrictions.String.Text))
 				else
 					for _, class in ipairs(gemEffect.GrantedEffect.ActiveSkill.WeaponRestrictions.WeaponClass) do
-						if weaponClassMap[class.ItemClass.Id] then
+						if weaponClasses[class.ItemClass.Id] then
 							table.insert(weaponRequirement, escapeGGGString(class.ItemClass.ItemClassCategory.Name))
 						end
 					end

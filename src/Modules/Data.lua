@@ -603,36 +603,35 @@ data.highPrecisionMods = {
 }
 
 data.weaponTypeInfo = {
-	["None"] = { oneHand = true, melee = true, flag = "Unarmed" },
+	["Unarmed"] = { oneHand = true, melee = true, flag = "Unarmed" },
 	["Bow"] = { oneHand = false, melee = false, flag = "Bow" },
 	["Crossbow"] = { oneHand = false, melee = false, flag = "Crossbow" },
 	["Claw"] = { oneHand = true, melee = true, flag = "Claw" },
 	["Dagger"] = { oneHand = true, melee = true, flag = "Dagger" },
 	["Spear"] = { oneHand = true, melee = true, flag = "Spear" },
 	["Flail"] = { oneHand = true, melee = true, flag = "Flail" },
-	["Staff"] = { oneHand = false, melee = true, flag = "Staff", label = "Quarterstaff" },
-	["Warstaff"] = { oneHand = false, melee = true, flag = "Warstaff" },
+	["Staff"] = { oneHand = false, melee = true, flag = "Staff" },
+	["Warstaff"] = { oneHand = false, melee = true, flag = "Quarterstaff" },
 	["Wand"] = { oneHand = true, melee = false, flag = "Wand" },
 	["One Hand Axe"] = { oneHand = true, melee = true, flag = "Axe" },
 	["One Hand Mace"] = { oneHand = true, melee = true, flag = "Mace" },
 	["One Hand Sword"] = { oneHand = true, melee = true, flag = "Sword" },
-	["Thrusting One Hand Sword"] = { oneHand = true, melee = true, flag = "Sword", label = "One Hand Sword" },
-	["Fishing Rod"] = { oneHand = false, melee = true, flag = "Fishing" },
+	["FishingRod"] = { oneHand = false, melee = true, flag = "Fishing" },
 	["Two Hand Axe"] = { oneHand = false, melee = true, flag = "Axe" },
 	["Two Hand Mace"] = { oneHand = false, melee = true, flag = "Mace" },
 	["Two Hand Sword"] = { oneHand = false, melee = true, flag = "Sword" },
 	["Talisman"] = { oneHand = false, melee = true, flag = "Talisman" },
 }
 data.unarmedWeaponData = {
-	[0] = { type = "None", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 6 }, -- Scion
-	[1] = { type = "None", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 5 }, -- Witch
-	[2] = { type = "None", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 5 }, -- Ranger
-	[6] = { type = "None", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 8 }, -- Warrior
-	[7] = { type = "None", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 5 }, -- Sorceress
-	[8] = { type = "None", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 5 }, -- Huntress
-	[9] = { type = "None", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 6 }, -- Mercenary
-	[10] = { type = "None", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 5 }, -- Monk
-	[11] = { type = "None", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 6 }, -- Druid
+	[0] = { type = "Unarmed", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 6 }, -- Scion
+	[1] = { type = "Unarmed", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 5 }, -- Witch
+	[2] = { type = "Unarmed", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 5 }, -- Ranger
+	[6] = { type = "Unarmed", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 8 }, -- Warrior
+	[7] = { type = "Unarmed", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 5 }, -- Sorceress
+	[8] = { type = "Unarmed", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 5 }, -- Huntress
+	[9] = { type = "Unarmed", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 6 }, -- Mercenary
+	[10] = { type = "Unarmed", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 5 }, -- Monk
+	[11] = { type = "Unarmed", AttackRate = 1.65, CritChance = data.characterConstants["unarmed_base_critical_strike_chance"] / 100, PhysicalMin = 2, PhysicalMax = 6 }, -- Druid
 }
 
 data.setJewelRadiiGlobally = function(treeVersion)
@@ -1140,6 +1139,7 @@ end
 
 data.runeforgingCrafts = require("Data.VerisiumCrafts")
 -- Item bases
+data.itemClassNames = LoadModule("Data/ItemClassNames")
 ---@type table<string, table>
 data.itemBases = { }
 for _, type in pairs(itemTypes) do
@@ -1148,19 +1148,23 @@ end
 
 -- Build lists of item bases, separated by type
 data.itemBaseLists = { }
+data.itemBaseTypeList = { }
 for name, base in pairs(data.itemBases) do
 	if not base.hidden then
 		local type = base.type
+		local label = data.itemClassNames[base.type]
 		if base.subType then
 			type = type .. ": " .. base.subType
+			label = label .. ": " .. base.subType
 		end
-		data.itemBaseLists[type] = data.itemBaseLists[type] or { }
+		if not data.itemBaseLists[type] then
+			data.itemBaseLists[type] = { }
+			table.insert(data.itemBaseTypeList, { label = label, type = type })
+		end
 		table.insert(data.itemBaseLists[type], { label = name:gsub(" %(.+%)",""), name = name, base = base })
 	end
 end
-data.itemBaseTypeList = { }
-for type, list in pairs(data.itemBaseLists) do
-	table.insert(data.itemBaseTypeList, type)
+for _, list in pairs(data.itemBaseLists) do
 	table.sort(list, function(a, b)
 		if a.base.req and b.base.req then
 			if a.base.req.level == b.base.req.level then
@@ -1177,7 +1181,7 @@ for type, list in pairs(data.itemBaseLists) do
 		end
 	end)
 end
-table.sort(data.itemBaseTypeList)
+table.sort(data.itemBaseTypeList, function(a, b) return a.label < b.label end)
 
 -- Rare templates
 data.rares = LoadModule("Data/Rares")

@@ -2299,6 +2299,33 @@ describe("TestSkills", function()
 		local noParrySpellDmg = build.calcsTab.mainOutput.AverageDamage
 		assert.equals(withParrySpellDmg, noParrySpellDmg, "Parry should not affect spell damage")
 	end)
+	it("enforces shield and buckler skill requirements", function()
+		local function disableReasons(offHandBase)
+			newBuild()
+			if offHandBase then
+				local item = new("Item"):Item("Rarity: NORMAL\n" .. offHandBase)
+				build.itemsTab:AddItem(item)
+				build.itemsTab:EquipItemInSet(item, build.itemsTab.activeItemSetId)
+			end
+			build.skillsTab:PasteSocketGroup("Shield Wall 20/0  1\nMagma Barrier 20/0  1\nParry 20/0  1")
+			runCallback("OnFrame")
+			local reasons = { }
+			for _, activeSkill in ipairs(build.calcsTab.mainEnv.player.activeSkillList) do
+				reasons[activeSkill.activeEffect.grantedEffect.id] = activeSkill.disableReason or false
+			end
+			return reasons
+		end
+		local buckler = disableReasons("Desert Buckler")
+		assert.are.equal("This skill requires a Shield", buckler.ShieldWallPlayer)
+		assert.is_false(buckler.MagmaBarrierPlayer)
+		assert.is_false(buckler.ParryPlayer)
+		local shield = disableReasons("Splintered Tower Shield")
+		assert.is_false(shield.ShieldWallPlayer)
+		assert.is_false(shield.MagmaBarrierPlayer)
+		assert.are.equal("This skill requires a Buckler", shield.ParryPlayer)
+		local none = disableReasons()
+		assert.are.equal("This skill requires a Buckler or Shield", none.MagmaBarrierPlayer)
+	end)
 	it("deals no damage when the support is not attached to a curse", function()
 		build.skillsTab:PasteSocketGroup([[Weapon Set: Both
 Fireball 20/0  1

@@ -84,12 +84,11 @@ local itemClassMap = {
 	["Dagger"] = "Dagger",
 	["Wand"] = "Wand",
 	["One Hand Sword"] = "One Hand Sword",
-	["Thrusting One Hand Sword"] = "One Hand Sword",
 	["One Hand Axe"] = "One Hand Axe",
 	["One Hand Mace"] = "One Hand Mace",
 	["Crossbow"] = "Crossbow",
 	["Bow"] = "Bow",
-	["Fishing Rod"] = "Fishing Rod",
+	["FishingRod"] = "FishingRod",
 	["Staff"] = "Staff",
 	["Warstaff"] = "Warstaff",
 	["Two Hand Sword"] = "Two Hand Sword",
@@ -100,7 +99,7 @@ local itemClassMap = {
 	["Flail"] = "Flail",
 	["Spear"] = "Spear",
 	["Talisman"] = "Talisman",
-	["Unarmed"] = "None",
+	["Unarmed"] = "Unarmed",
 }
 
 local directiveTable = { }

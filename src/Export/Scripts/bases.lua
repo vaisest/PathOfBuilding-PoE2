@@ -7,13 +7,34 @@ local s_format = string.format
 
 local directiveTable = { }
 local bases = { All = { } }
-
-directiveTable.type = function(state, args, out)
-	state.type = args
-end
+local itemClassNames = { }
 
 directiveTable.subType = function(state, args, out)
 	state.subType = args
+	state.subTypeFrom = nil
+end
+
+-- "defences": from the str/dex/int armour tag (e.g. str_int_armour -> Armour/Energy Shield)
+-- "class": from the item class name (e.g. Transcendent Arm)
+directiveTable.subTypeFrom = function(state, args, out)
+	state.subType = nil
+	state.subTypeFrom = args
+end
+
+local defenceNames = { str = "Armour", dex = "Evasion", int = "Energy Shield" }
+local function getDefenceSubType(tag)
+	local attributes = tag:match("^([a-z_]+)_armour$")
+	if not attributes then
+		return
+	end
+	local defences = { }
+	for attribute in attributes:gmatch("[a-z]+") do
+		if not defenceNames[attribute] then
+			return
+		end
+		table.insert(defences, defenceNames[attribute])
+	end
+	return table.concat(defences, "/")
 end
 
 directiveTable.forceShow = function(state, args, out)
@@ -83,6 +104,9 @@ directiveTable.base = function(state, args, out)
 		return superClassQuality
 	end
 
+	local itemClassCategory = baseItemType.ItemClass.ItemClassCategory
+	local itemType = itemClassCategory.Id
+	itemClassNames[itemType] = escapeGGGString(itemClassCategory.Name)
 	local baseItemTags = getBaseItemTags(baseItemType.BaseType)
 	local maximumQuality = getMaximumQuality(baseItemType.BaseType)
 	if not displayName then
@@ -90,20 +114,34 @@ directiveTable.base = function(state, args, out)
 	end
 	displayName = displayName:gsub("\195\182","o")
 	displayName = displayName:gsub("^%s*(.-)%s*$", "%1") -- trim spaces GGG might leave in by accident
-	displayName = displayName ~= "Energy Blade" and displayName or (state.type == "One Hand Sword" and "Energy Blade One Handed" or "Energy Blade Two Handed")
+	displayName = displayName ~= "Energy Blade" and displayName or (itemType == "One Hand Sword" and "Energy Blade One Handed" or "Energy Blade Two Handed")
 	if displayName:find("DNT") then
 		return
 	end
 	local hidden = (state.forceHide and not baseTypeId:match("Talisman") and not state.forceShow) or baseTypeId:find("Unique", 1, true) or displayName:find("Runemastered", 1, true)
 	out:write('itemBases["', displayName, '"] = {\n')
-	out:write('\ttype = "', state.type, '",\n')
-	if state.subType and #state.subType > 0 then
-		out:write('\tsubType = "', state.subType, '",\n')
+	out:write('\ttype = "', itemType, '",\n')
+	local subType = state.subType
+	if state.subTypeFrom == "class" then
+		subType = baseItemType.ItemClass.Name
+	elseif state.subTypeFrom == "defences" then
+		for _, tag in ipairs(baseItemTags or { }) do
+			subType = subType or getDefenceSubType(tag)
+		end
+		for _, tag in ipairs(baseItemType.Tags) do
+			subType = subType or getDefenceSubType(tag.Id)
+		end
+	end
+	if subType == "" then
+		subType = nil
+	end
+	if subType then
+		out:write('\tsubType = "', subType, '",\n')
 	end
 	if maximumQuality ~= 0 then --If it crashes on this line, you are missing a .It file for a base ConPrintf(baseItemType.BaseType)
 		out:write('\tquality = ', maximumQuality, ',\n')
 	end
-	if state.type == "Belt" then
+	if itemType == "Belt" then
 			out:write('\tcharmLimit = 0,\n')
 	end
 	local itemSpirit = dat("ItemSpirit"):GetRow("BaseItemType", baseItemType)
@@ -151,7 +189,7 @@ directiveTable.base = function(state, args, out)
 			hasCharmSlots = true
 		end
 	end
-	if state.type == "Belt" and not hasCharmSlots then
+	if itemType == "Belt" and not hasCharmSlots then
 		table.insert(implicitMods, dat("Mods"):GetRow("Id", "BeltImplicitCharmSlots3"))
 	end
 	table.sort(implicitMods, function(a, b)
@@ -323,11 +361,11 @@ directiveTable.base = function(state, args, out)
 		end
 		out:write('},\n')
 	end
-	if state.type == "Flask" or state.type == "Charm" then
+	if itemType == "Flask" or itemType == "Charm" then
 		local flask = dat("Flasks"):GetRow("BaseItemType", baseItemType)
 		if flask then
 			local compCharges = dat("ComponentCharges"):GetRow("BaseItemType", baseItemType.Id)
-			if state.type == "Charm" then
+			if itemType == "Charm" then
 				out:write('\tcharm = { ')
 			else
 				out:write('\tflask = { ')
@@ -364,7 +402,7 @@ directiveTable.base = function(state, args, out)
 			reqLevel = baseItemType.DropLevel
 		end
 	end
-	if state.type == "Flask" or state.type == "Charm" then
+	if itemType == "Flask" or itemType == "Charm" then
 		if baseItemType.DropLevel > 2 then
 			reqLevel = baseItemType.DropLevel
 		end
@@ -389,12 +427,12 @@ directiveTable.base = function(state, args, out)
 	out:write('},\n}\n')
 
 	if not hidden then
-		bases[state.type] = bases[state.type] or {}
-		local subtype = state.subType and #state.subType and state.subType or ""
-		if not bases[state.type][subtype] or itemValueSum > bases[state.type][subtype][2] then
-			bases[state.type][subtype] = { displayName, itemValueSum }
+		bases[itemType] = bases[itemType] or {}
+		local subtype = subType or ""
+		if not bases[itemType][subtype] or itemValueSum > bases[itemType][subtype][2] then
+			bases[itemType][subtype] = { displayName, itemValueSum }
 		end
-		bases["All"][displayName] = { state.type, state.subType }
+		bases["All"][displayName] = { itemType, subType, combinedTags.onehand and "One Hand" or combinedTags.twohand and "Two Hand" or "" }
 	end
 end
 
@@ -427,7 +465,11 @@ directiveTable.setBestBase = function(state, args, out)
 	if not baseClass then
 		baseClass, baseSubType, values = args:match("^([^%)]+), ([^%)]+), %[ ([^%)]+)%]")
 	end
-	local itemName = itemNameOverride and itemNameOverride or (baseSubType..' '..baseClass)
+	if not baseClass then
+		baseClass, values = args:match("^([^,]+), %[([^%]]+)%]")
+		baseSubType = ""
+	end
+	local itemName = itemNameOverride or (baseSubType.." "..itemClassNames[baseClass]):gsub("^ ", "")
 	local base = bases[baseClass][baseSubType][1]
 	out:write('[[\n')
 	out:write(itemName,'\n')
@@ -458,17 +500,18 @@ directiveTable.setBase = function(state, args, out)
 		return
 	end
 	out:write('[[\n')
-	local baseClass, baseSubType = unpack(bases["All"][baseName])
-	local groupName = baseClass
+	local baseClass, baseSubType, handedness = unpack(bases["All"][baseName])
+	local baseLabel = itemClassNames[baseClass]
+	local groupName = baseLabel
 	if itemName then
-		out:write(s_format(itemName, baseClass):gsub("One Hand", "1H"):gsub("Two Hand", "2H"),'\n')
-		groupName = s_format(itemName, (baseClass:match("One Hand") or baseClass:match("Claw") or baseClass:match("Dagger") or baseClass:match("Sceptre") or baseClass:match("Wand")) and "One Hand" or (baseClass:match("Two Hand") or baseClass:match("Staff") or baseClass:match("Talisman")) and "Two Hand" or "")
+		out:write(s_format(itemName, baseLabel):gsub("One Hand", "1H"):gsub("Two Hand", "2H"),'\n')
+		groupName = s_format(itemName, handedness)
 	else
 		if baseSubType then
-			groupName = baseSubType..' '..baseClass
+			groupName = baseSubType..' '..baseLabel
 			out:write(groupName,'\n')
 		else
-			out:write(baseClass,'\n')
+			out:write(baseLabel,'\n')
 		end
 	end
 	out:write(baseName,'\n')
@@ -520,6 +563,16 @@ local itemTypes = {
 for _, name in pairs(itemTypes) do
 	processTemplateFile(name, "Bases/", "../Data/Bases/", directiveTable)
 end
+
+local out = io.open("../Data/ItemClassNames.lua", "w")
+out:write('-- This file is automatically generated, do not edit!\n')
+out:write('-- Item data (c) Grinding Gear Games\n\n')
+out:write('return {\n')
+for itemType, name in pairsSortByKey(itemClassNames) do
+	out:write('\t["', itemType, '"] = "', name, '",\n')
+end
+out:write('}\n')
+out:close()
 
 print("Item bases exported.")
 

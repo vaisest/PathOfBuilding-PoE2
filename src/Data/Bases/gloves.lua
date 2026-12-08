@@ -2038,6 +2038,7 @@ itemBases["Runemastered Grand Manchettes"] = {
 
 itemBases["Fists of Stone"] = {
 	type = "Gloves",
+	subType = "Evasion/Energy Shield",
 	quality = 20,
 	hidden = true,
 	socketLimit = 3,
@@ -2049,6 +2050,7 @@ itemBases["Fists of Stone"] = {
 }
 itemBases["Runeforged Fists of Stone"] = {
 	type = "Gloves",
+	subType = "Evasion/Energy Shield",
 	quality = 20,
 	hidden = true,
 	socketLimit = 3,

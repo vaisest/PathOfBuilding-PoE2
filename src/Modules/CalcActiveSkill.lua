@@ -337,7 +337,7 @@ local function getWeaponFlags(env, weaponData, weaponTypes, gemTags)
 	if weaponData.countsAsAll1H then
 		flags = bor(ModFlag.Axe, ModFlag.Claw, ModFlag.Dagger, ModFlag.Mace, ModFlag.Sword, ModFlag.Spear)
 	end
-	if weaponData.type ~= "None" then
+	if weaponData.type ~= "Unarmed" then
 		flags = bor(flags, ModFlag.Weapon)
 		if info.oneHand then
 			flags = bor(flags, ModFlag.Weapon1H)
@@ -497,10 +497,22 @@ function calcs.buildActiveSkillModList(env, activeSkill)
 		activeEffect.srcInstance.skillPartCalcs = nil
 	end
 
-	if (skillTypes[SkillType.RequiresShield] or skillFlags.shieldAttack) and not activeSkill.summonSkill and (not activeSkill.actor.itemList["Weapon 2"] or activeSkill.actor.itemList["Weapon 2"].type ~= "Shield") then
-		-- Skill requires a shield to be equipped
-		skillFlags.disable = true
-		activeSkill.disableReason = "This skill requires a Shield"
+	local requiredItemTypes = activeGrantedEffect.requiredItemTypes
+	if not requiredItemTypes and (skillTypes[SkillType.RequiresShield] or skillFlags.shieldAttack) then
+		requiredItemTypes = { ["Shield"] = true, ["Buckler"] = true }
+	end
+	if requiredItemTypes and not activeSkill.summonSkill then
+		local actor = activeSkill.actor
+		local mainHand = actor.itemList["Weapon 1"] and actor.itemList["Weapon 1"].type or actor.minionData and actor.minionData.weaponType1
+		local offHand = actor.itemList["Weapon 2"] and actor.itemList["Weapon 2"].type or actor.minionData and actor.minionData.weaponType2
+		if not (requiredItemTypes[mainHand] or requiredItemTypes[offHand]) then
+			local names = { }
+			for type in pairsSortByKey(requiredItemTypes) do
+				t_insert(names, env.data.itemClassNames[type] or type)
+			end
+			skillFlags.disable = true
+			activeSkill.disableReason = "This skill requires a " .. table.concat(names, " or ")
+		end
 	end
 
 	-- initialize weapon flags
@@ -527,7 +539,7 @@ function calcs.buildActiveSkillModList(env, activeSkill)
 		local weapon1Flags, weapon1Info = getWeaponFlags(env, activeSkill.actor.weaponData1, weaponTypes, gemTags)
 		if not weapon1Flags and activeSkill.summonSkill then
 			-- Minion skills seem to ignore weapon types
-			weapon1Flags, weapon1Info = ModFlag[env.data.weaponTypeInfo["None"].flag], env.data.weaponTypeInfo["None"]
+			weapon1Flags, weapon1Info = ModFlag[env.data.weaponTypeInfo["Unarmed"].flag], env.data.weaponTypeInfo["Unarmed"]
 		end
 		if weapon1Flags then
 			if skillFlags.attack or skillFlags.dotFromAttack then
@@ -904,7 +916,7 @@ function calcs.buildActiveSkillModList(env, activeSkill)
 	end
 
 	-- Hollow Palm Technique added phys for skills that would use Quarterstaff
-	if activeSkill.actor.modDB.conditions.HollowPalm and not (skillModList:Flag(nil, "UseFacebreakerItemDamage") and activeEffect.grantedEffect.weaponTypes and activeEffect.grantedEffect.weaponTypes["One Hand Mace"]) and ((activeEffect.grantedEffect.weaponTypes and activeEffect.grantedEffect.weaponTypes.Staff) or skillModList:Flag(activeSkill.skillCfg, "UseHollowPalmDamage")) then
+	if activeSkill.actor.modDB.conditions.HollowPalm and not (skillModList:Flag(nil, "UseFacebreakerItemDamage") and activeEffect.grantedEffect.weaponTypes and activeEffect.grantedEffect.weaponTypes["One Hand Mace"]) and ((activeEffect.grantedEffect.weaponTypes and activeEffect.grantedEffect.weaponTypes.Warstaff) or skillModList:Flag(activeSkill.skillCfg, "UseHollowPalmDamage")) then
 		local gemLevel = activeEffect.level
 		local physMin = data.hollowPalmAddedPhys[gemLevel and gemLevel or 1][1]
 		local physMax = data.hollowPalmAddedPhys[gemLevel and gemLevel or 1][2]
@@ -1009,7 +1021,7 @@ function calcs.buildActiveSkillModList(env, activeSkill)
 				minion.weaponData1 = env.player.weaponData1
 			else
 				minion.weaponData1 = {
-					type = minion.minionData.weaponType1 or "None",
+					type = minion.minionData.weaponType1 or "Unarmed",
 					AttackRate = 1 / attackTime,
 					CritChance = minion.minionData.critChance,
 					PhysicalMin = floor(damage * (1 - minion.minionData.damageSpread)),

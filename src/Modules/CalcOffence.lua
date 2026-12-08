@@ -2534,7 +2534,7 @@ function calcs.offence(env, actor, activeSkill)
 					source[damageType.."Max"] = source["Facebreaker"..damageType.."Max"] or 0
 				end
 			end
-			if critOverride and source.type and source.type ~= "None" then
+			if critOverride and source.type and source.type ~= "Unarmed" then
 				source.CritChance = critOverride
 			end
 			if skillData.CritChance then
@@ -2558,7 +2558,7 @@ function calcs.offence(env, actor, activeSkill)
 			if skillFlags.unarmed then
 				source = copyTable(data.unarmedWeaponData[env.classId])
 			end
-			if critOverride and source.type and source.type ~= "None" then
+			if critOverride and source.type and source.type ~= "Unarmed" then
 				source.CritChance = critOverride
 			end
 			if skillData.CritChance then
