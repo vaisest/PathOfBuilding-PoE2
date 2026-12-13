@@ -368,6 +368,9 @@ statMap = {
 #set PlagueBearerPlayer
 #flags
 statMap = {
+	["plague_bearer_gains_%_of_damage_from_inflicted_poisons"] = {
+		mod("PlagueBearerStorageRate", "BASE", nil, 0, 0, { type = "GlobalEffect", effectType = "Buff", effectName = "Plague Bearer" }),
+	},
 	["plague_bearer_maximum_stored_poison_damage"] = {
 		mod("PlagueBearerMaxDamage", "BASE", nil, 0, 0, { type = "GlobalEffect", effectType = "Buff", effectName = "Plague Bearer" }),
 	},
@@ -642,6 +645,11 @@ statMap = {
 #skill ToxicGrowthPlayer
 #set ToxicGrowthPlayer
 #flags attack projectile area
+statMap = {
+	-- Only the burst benefits from pustule growth.
+	["toxic_pustule_max_burst_damage_+%_final_from_stored_poison"] = { },
+	["toxic_pustule_max_additional_burst_base_radius_+"] = { },
+},
 #mods
 #set ToxicGrowthBurstPlayer
 #flags attack projectile area
