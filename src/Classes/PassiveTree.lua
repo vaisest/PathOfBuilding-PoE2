@@ -632,8 +632,12 @@ function PassiveTreeClass:LoadImage(imgName, data, ...)
 		local w1, w2, w3, w4, h1, h2, h3, h4 = header:byte(17, 24)
 		data.width = ((w1 * 256 + w2) * 256 + w3) * 256 + w4
 		data.height = ((h1 * 256 + h2) * 256 + h3) * 256 + h4
+	elseif header and imgName:match("_%d+_%d+_%w+%.dds") then
+		-- DDS sheet names encode the layer size, e.g. skills_128_128_BC1.dds.zst
+		data.handle:Load("TreeData/"..self.treeVersion.."/"..imgName, "ASYNC", ...)
+		local width, height = imgName:match("_(%d+)_(%d+)_%w+%.dds")
+		data.width, data.height = tonumber(width), tonumber(height)
 	else
-		-- Asynchronously loaded DDS sheets can stay invisible after Restart() due to SimpleGraphic's frame elision
 		data.handle:Load("TreeData/"..self.treeVersion.."/"..imgName, ...)
 		data.width, data.height = data.handle:ImageSize()
 	end
