@@ -1082,6 +1082,15 @@ function PassiveTreeViewClass:Draw(build, viewPort, inputEvents)
 			SetDrawLayer(nil, 25)
 		end
 
+		-- Quest reward frames are solid discs, so they are drawn below the icon
+		if overlay and node.isQuestReward then
+			local overlayImage = tree:GetAssetByName(overlay)
+			overlayImage.width = node.targetSize["overlay"].width
+			overlayImage.height = node.targetSize["overlay"].height
+			self:DrawAsset(overlayImage, scrX, scrY, scale)
+			overlay = nil
+		end
+
 		-- Draw base artwork
 		if base then
 			-- apply target size to the base image
@@ -1178,6 +1187,16 @@ function PassiveTreeViewClass:Draw(build, viewPort, inputEvents)
 				SetDrawColor(1, 1, 1)
 			elseif allocModeColor then
 				SetDrawColor(1, 1, 1)
+			end
+		end
+		-- Quest reward choices show the number of the selected option
+		local variantOverride = node.isQuestReward and node.alloc and spec.hashOverrides[nodeId]
+		if variantOverride and variantOverride.variantIndex then
+			local numberImage = tree:GetAssetByName("GoldenNumber" .. variantOverride.variantIndex)
+			if numberImage then
+				numberImage.width = node.targetSize["number"].width
+				numberImage.height = node.targetSize["number"].height
+				self:DrawAsset(numberImage, scrX, scrY, scale)
 			end
 		end
 		if self.searchStrResults[nodeId] then

@@ -1537,6 +1537,29 @@ return {
 				[5]=1
 			}
 		},
+		["group-background_108_108_BC7.dds.zst"]={
+			GoldenNumber1={
+				[1]=0,
+				[2]=0,
+				[3]=99,
+				[4]=99,
+				[5]=1
+			},
+			GoldenNumber2={
+				[1]=0,
+				[2]=0,
+				[3]=99,
+				[4]=99,
+				[5]=2
+			},
+			GoldenNumber3={
+				[1]=0,
+				[2]=0,
+				[3]=99,
+				[4]=99,
+				[5]=3
+			}
+		},
 		["group-background_112_112_BC7.dds.zst"]={
 			PSSkillFrame={
 				[1]=0,
@@ -2308,6 +2331,29 @@ return {
 				[3]=159,
 				[4]=160,
 				[5]=6
+			}
+		},
+		["group-background_188_188_BC7.dds.zst"]={
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=179,
+				[4]=179,
+				[5]=1
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=179,
+				[4]=179,
+				[5]=2
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=179,
+				[4]=179,
+				[5]=3
 			}
 		},
 		["group-background_216_216_BC7.dds.zst"]={
@@ -4205,6 +4251,176 @@ return {
 			["Art/2DArt/SkillIcons/passives/totemmax.dds"]=458,
 			["Art/2DArt/SkillIcons/passives/vaalpact.dds"]=459
 		},
+		["skills-disabled_168_168_BC7.dds.zst"]={
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a1candlemass.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=1
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a1skull.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=2
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a1wolfhead.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=3
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2altar.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=4
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2altarleft.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=5
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2altarright.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=6
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2shrine.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=7
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3flamecore.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=8
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potion.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=9
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potionblue.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=10
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potiongreen.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=11
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potionred.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=12
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3skull.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=13
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4goddess.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=14
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4goddessleft.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=15
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4goddessright.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=16
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4hinekora.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=17
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4sharkfin.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=18
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattoodex.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=19
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattooint.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=20
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattoostr.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=21
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a5skull.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=22
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a5vial.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=23
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/unknown.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=24
+			}
+		},
 		["skills-disabled_172_172_BC1.dds.zst"]={
 			["Art/2DArt/SkillIcons/passives/MasteryBlank.dds"]=1
 		},
@@ -4872,6 +5088,176 @@ return {
 			["Art/2DArt/SkillIcons/passives/strongarm.dds"]=457,
 			["Art/2DArt/SkillIcons/passives/totemmax.dds"]=458,
 			["Art/2DArt/SkillIcons/passives/vaalpact.dds"]=459
+		},
+		["skills_168_168_BC7.dds.zst"]={
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a1candlemass.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=1
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a1skull.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=2
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a1wolfhead.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=3
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2altar.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=4
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2altarleft.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=5
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2altarright.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=6
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2shrine.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=7
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3flamecore.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=8
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potion.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=9
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potionblue.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=10
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potiongreen.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=11
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potionred.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=12
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3skull.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=13
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4goddess.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=14
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4goddessleft.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=15
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4goddessright.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=16
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4hinekora.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=17
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4sharkfin.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=18
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattoodex.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=19
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattooint.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=20
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattoostr.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=21
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a5skull.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=22
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a5vial.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=23
+			},
+			["art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/unknown.dds"]={
+				[1]=0,
+				[2]=0,
+				[3]=159,
+				[4]=159,
+				[5]=24
+			}
 		},
 		["skills_172_172_BC1.dds.zst"]={
 			["Art/2DArt/SkillIcons/passives/MasteryBlank.dds"]=1
@@ -45722,9 +46108,15 @@ return {
 			connections={
 			},
 			group=956,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/unknown.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Uhtred's Boon",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=7753,
@@ -45856,14 +46248,20 @@ return {
 			connections={
 			},
 			group=930,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattoostr.dds",
 			isFreeAllocate=true,
 			isMultipleChoiceVariant=true,
+			isQuestReward=true,
 			name="Tattoo of Ngamahu",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds"
+			},
 			options={
 				[1]={
 					effectId=28411,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattoostr.dds",
 					name="Strength Tattoo of Ngamahu",
 					stats={
 						[1]="+5 to Strength"
@@ -45871,7 +46269,7 @@ return {
 				},
 				[2]={
 					effectId=47471,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattoostr.dds",
 					name="Fire Tattoo of Ngamahu",
 					stats={
 						[1]="+5% to Fire Resistance"
@@ -49690,9 +50088,15 @@ return {
 			connections={
 			},
 			group=962,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4hinekora.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Eye of Hinekora",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=9654,
@@ -59604,9 +60008,15 @@ return {
 			connections={
 			},
 			group=1089,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3skull.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Gemrot Skull",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=14354,
@@ -66210,9 +66620,15 @@ return {
 			connections={
 			},
 			group=1116,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a1candlemass.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Candlemass' Essence",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=17386,
@@ -76899,14 +77315,20 @@ return {
 			connections={
 			},
 			group=1180,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2altar.dds",
 			isFreeAllocate=true,
 			isMultipleChoiceVariant=true,
+			isQuestReward=true,
 			name="Clan Relics",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds"
+			},
 			options={
 				[1]={
 					effectId=59392,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2altarleft.dds",
 					name="Kabala Clan Relic",
 					stats={
 						[1]="+1 Charm Slot",
@@ -76915,7 +77337,7 @@ return {
 				},
 				[2]={
 					effectId=53229,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2altarright.dds",
 					name="Sun Clan Relic",
 					stats={
 						[1]="30% increased Charm Effect Duration",
@@ -93519,14 +93941,20 @@ return {
 			connections={
 			},
 			group=955,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattoodex.dds",
 			isFreeAllocate=true,
 			isMultipleChoiceVariant=true,
+			isQuestReward=true,
 			name="Tattoo of Tawhoa",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds"
+			},
 			options={
 				[1]={
 					effectId=27836,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattoodex.dds",
 					name="Dexterity Tattoo of Tawhoa",
 					stats={
 						[1]="+5 to Dexterity"
@@ -93534,7 +93962,7 @@ return {
 				},
 				[2]={
 					effectId=24890,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattoodex.dds",
 					name="Lightning Tattoo of Tawhoa",
 					stats={
 						[1]="+5% to Lightning Resistance"
@@ -102253,9 +102681,15 @@ return {
 			connections={
 			},
 			group=1088,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a1wolfhead.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Head of the Winter Wolf",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=34570,
@@ -123740,9 +124174,15 @@ return {
 			connections={
 			},
 			group=945,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/unknown.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Vorana's Boon",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=44745,
@@ -126883,9 +127323,15 @@ return {
 			connections={
 			},
 			group=1106,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a1skull.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Gembloom Skull",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=46213,
@@ -131009,9 +131455,15 @@ return {
 			connections={
 			},
 			group=896,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a5vial.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Mysterious Vial",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=48343,
@@ -132995,9 +133447,15 @@ return {
 			connections={
 			},
 			group=1105,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3flamecore.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="The Flame Core",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=49123,
@@ -133411,9 +133869,15 @@ return {
 			connections={
 			},
 			group=1182,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a2shrine.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Sisters of Garukhan",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=49308,
@@ -140838,14 +141302,20 @@ return {
 			connections={
 			},
 			group=1117,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potion.dds",
 			isFreeAllocate=true,
 			isMultipleChoiceVariant=true,
+			isQuestReward=true,
 			name="Venom Draught",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds"
+			},
 			options={
 				[1]={
 					effectId=51539,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potionred.dds",
 					name="Venom Draught of Stone",
 					stats={
 						[1]="25% increased Stun Threshold"
@@ -140853,7 +141323,7 @@ return {
 				},
 				[2]={
 					effectId=1322,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potiongreen.dds",
 					name="Venom Draught of the Veil",
 					stats={
 						[1]="30% increased Elemental Ailment Threshold"
@@ -140861,7 +141331,7 @@ return {
 				},
 				[3]={
 					effectId=23584,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a3potionblue.dds",
 					name="Venom Draught of Clarity",
 					stats={
 						[1]="25% increased Mana Regeneration Rate"
@@ -147379,9 +147849,15 @@ return {
 			connections={
 			},
 			group=895,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a5skull.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Gemcrust Skull",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=55625,
@@ -152211,9 +152687,15 @@ return {
 			connections={
 			},
 			group=971,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/unknown.dds",
 			isFreeAllocate=true,
+			isQuestReward=true,
 			name="Medved's Boon",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbg.dds"
+			},
 			orbit=0,
 			orbitIndex=0,
 			skill=57906,
@@ -159868,14 +160350,20 @@ return {
 			connections={
 			},
 			group=941,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattooint.dds",
 			isFreeAllocate=true,
 			isMultipleChoiceVariant=true,
+			isQuestReward=true,
 			name="Tattoo of Tasalio",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds"
+			},
 			options={
 				[1]={
 					effectId=29191,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattooint.dds",
 					name="Intelligence Tattoo of Tasalio",
 					stats={
 						[1]="+5 to Intelligence"
@@ -159883,7 +160371,7 @@ return {
 				},
 				[2]={
 					effectId=37405,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4tattooint.dds",
 					name="Cold Tattoo of Tasalio",
 					stats={
 						[1]="+5% to Cold Resistance"
@@ -160540,14 +161028,20 @@ return {
 			connections={
 			},
 			group=973,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4sharkfin.dds",
 			isFreeAllocate=true,
 			isMultipleChoiceVariant=true,
+			isQuestReward=true,
 			name="Karui Lesson",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds"
+			},
 			options={
 				[1]={
 					effectId=53541,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4sharkfin.dds",
 					name="Kaom's Lesson",
 					stats={
 						[1]="30% increased Armour, Evasion and Energy Shield"
@@ -160555,7 +161049,7 @@ return {
 				},
 				[2]={
 					effectId=28333,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4sharkfin.dds",
 					name="Rakiata's Lesson",
 					stats={
 						[1]="+15% of Armour also applies to Elemental Damage",
@@ -166047,14 +166541,20 @@ return {
 			connections={
 			},
 			group=996,
-			icon="",
+			icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4goddess.dds",
 			isFreeAllocate=true,
 			isMultipleChoiceVariant=true,
+			isQuestReward=true,
 			name="Goddess of Justice",
+			nodeOverlay={
+				alloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonhover.dds",
+				path="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds",
+				unalloc="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusbgbuttonnormal.dds"
+			},
 			options={
 				[1]={
 					effectId=37114,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4goddessright.dds",
 					name="Goddess of Justice",
 					stats={
 						[1]="30% increased Life Recovery from Flasks"
@@ -166062,7 +166562,7 @@ return {
 				},
 				[2]={
 					effectId=57480,
-					icon="",
+					icon="art/textures/interface/2d/2dart/uiimages/ingame/passivetree/bonusicons/a4goddessleft.dds",
 					name="Goddess of Justice",
 					stats={
 						[1]="30% increased Mana Recovery from Flasks"
