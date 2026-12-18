@@ -176,6 +176,8 @@ function listMode:OnFrame(inputEvents)
 				end
 			elseif event.key == "n" and IsKeyDown("CTRL") then
 				main:SetMode("BUILD", false, "Unnamed build")
+			elseif event.key == "f" and IsKeyDown("CTRL") then
+				self:SelectControl(self.controls.searchText)
 			elseif event.key == "MOUSE4" then
 				self.controls.buildList.controls.path:Undo()
 			elseif event.key == "MOUSE5" then

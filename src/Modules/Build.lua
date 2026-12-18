@@ -1144,6 +1144,9 @@ function buildMode:CloseBuild()
 	main:SetMode("LIST", self.dbFileName and self.buildName, self.dbFileSubPath)
 end
 
+function buildMode:NewBuild()
+	main:SetMode("BUILD", false, "Unnamed build")
+end
 function buildMode:Load(xml, fileName)
 	self.targetVersion = xml.attrib.targetVersion or legacyTargetVersion
 	if xml.attrib.viewMode then
@@ -1291,6 +1294,7 @@ function buildMode:ResetModFlags()
 	self.calcsTab.modFlag = false
 end
 
+local viewModeCycleOrder = { "IMPORT", "NOTES", "CONFIG", "TREE", "SKILLS", "ITEMS", "CALCS", "PARTY", "COMPARE" }
 function buildMode:OnFrame(inputEvents)
 	-- Stop at drawing the background if the loaded build needs to be converted
 	if not self.targetVersion then
@@ -1315,13 +1319,23 @@ function buildMode:OnFrame(inputEvents)
 						self.viewMode = "IMPORT"
 					self.importTab:SelectControl(self.importTab.controls.importCodeIn)
 				elseif event.key == "s" then
-					self:SaveDBFile()
+					if IsKeyDown("SHIFT") then
+						self:OpenSaveAsPopup()
+					else
+						self:SaveDBFile()
+					end
 					inputEvents[id] = nil
 				elseif event.key == "w" then
 					if self.unsaved then
 						self:OpenSavePopup("LIST")
 					else
 						self:CloseBuild()
+					end
+				elseif event.key == "n" then
+					if self.unsaved then
+						self:OpenSavePopup("NEW")
+					else
+						self:NewBuild()
 					end
 				elseif event.key == "1" then
 					self.viewMode = "TREE"
@@ -1337,6 +1351,13 @@ function buildMode:OnFrame(inputEvents)
 					self.viewMode = "NOTES"
 				elseif event.key == "7" then
 					self.viewMode = "PARTY"
+				elseif event.key == "8" then
+					self.viewMode = "COMPARE"
+				elseif event.key == "TAB" then
+					local index = isValueInArray(viewModeCycleOrder, self.viewMode) or 1
+					local step = IsKeyDown("SHIFT") and -1 or 1
+					self.viewMode = viewModeCycleOrder[(index - 1 + step) % #viewModeCycleOrder + 1]
+					inputEvents[id] = nil
 				end
 			end
 		elseif event.type == "KeyUp" and event.key == "LEFTBUTTON" and self.controls.pointDisplay:IsMouseInBounds() then
@@ -1579,11 +1600,13 @@ end
 function buildMode:OpenSavePopup(mode)
 	local modeDesc = {
 		["LIST"] = "now?",
+		["NEW"] = "before starting a new build?",
 		["EXIT"] = "before exiting?",
 		["UPDATE"] = "before updating?",
 	}
 	local controls = { }
-	controls.label = new("LabelControl"):LabelControl(nil, { 0, 20, 0, 16 }, "^7This build has unsaved changes.\nDo you want to save them " .. modeDesc[mode])
+	local msg = "^7This build has unsaved changes.\nDo you want to save them " .. modeDesc[mode]
+	controls.label = new("LabelControl"):LabelControl(nil, { 0, 20, 0, 16 }, msg)
 	controls.save = new("ButtonControl"):ButtonControl(nil, { -90, 70, 80, 20 }, "Save", function()
 		main:ClosePopup()
 		self.actionOnSave = mode
@@ -1593,6 +1616,8 @@ function buildMode:OpenSavePopup(mode)
 		main:ClosePopup()
 		if mode == "LIST" then
 			self:CloseBuild()
+		elseif mode == "NEW" then
+			self:NewBuild()
 		elseif mode == "EXIT" then
 			Exit()
 		elseif mode == "UPDATE" then
@@ -1602,7 +1627,7 @@ function buildMode:OpenSavePopup(mode)
 	controls.close = new("ButtonControl"):ButtonControl(nil, { 90, 70, 80, 20 }, "Cancel", function()
 		main:ClosePopup()
 	end)
-	main:OpenPopup(300, 100, "Save Changes", controls)
+	main:OpenPopup(m_max(DrawStringWidth(16, "VAR", msg) + 30, 300), 100, "Save Changes", controls)
 end
 
 function buildMode:OpenSaveAsPopup()
@@ -2797,6 +2822,8 @@ function buildMode:SaveDBFile()
 
 	if action == "LIST" then
 		self:CloseBuild()
+	elseif action == "NEW" then
+		self:NewBuild()
 	elseif action == "EXIT" then
 		Exit()
 	elseif action == "UPDATE" then

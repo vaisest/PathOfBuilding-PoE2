@@ -18,14 +18,17 @@ Ctrl + 4	Jump to calcs tab
 Ctrl + 5	Jump to config tab
 Ctrl + 6	Jump to notes tab
 Ctrl + 7	Jump to party tab
+Ctrl + 8	Jump to compare tab
 Ctrl + I	Jump to import tab
+Ctrl + Tab	Next tab (Ctrl + Shift + Tab for previous)
 Ctrl + A	Select all
 Ctrl + C	Copy
 Ctrl + D	Toggle stat diff display (Passive Tree tab / Items tab)
-Ctrl + F	Show find / search box (e.g. unique item / tree)
+Ctrl + F	Show find / search box (e.g. unique item / tree / build list)
 Ctrl + M	Manage Trees (Tree tab only)
-Ctrl + N	New build (in build selection menu)
+Ctrl + N	New build (gives save prompt if unsaved)
 Ctrl + S	Save build to file
+Ctrl + Shift + S	Save build as a new file
 Ctrl + U	Check for update
 Ctrl + V or RMB	Paste
 Ctrl + W or
