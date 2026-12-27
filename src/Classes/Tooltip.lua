@@ -200,7 +200,7 @@ function TooltipClass:FindKeywords(text, rowStart, rowLength, keywords)
 	return spans
 end
 
-function TooltipClass:AddLine(size, text, font, background, modLine, keywords)
+function TooltipClass:AddLine(size, text, font, background, modLine, keywords, lerpColour)
 	if text then
 		local fontToUse
 		if main.showFlavourText then
@@ -228,11 +228,11 @@ function TooltipClass:AddLine(size, text, font, background, modLine, keywords)
 						end
 					end
 					if activeColour then wrappedLine = wrappedLine .. "^7" end
-					t_insert(self.lines, { size = size, text = wrappedLine, block = #self.blocks, font = fontToUse, center = self.center, background = background, modLine = modLine, keywords = self:FindKeywords(line, rowStart, rowLength, keywords) })
+					t_insert(self.lines, { size = size, text = wrappedLine, block = #self.blocks, font = fontToUse, center = self.center, background = background, modLine = modLine, keywords = self:FindKeywords(line, rowStart, rowLength, keywords), lerpColour = lerpColour })
 					rowStart = rowStart + rowLength + 1
 				end
 			else
-				t_insert(self.lines, { size = size, text = line, block = #self.blocks, font = fontToUse, center = self.center, background = background, modLine = modLine, keywords = self:FindKeywords(line, nil, nil, keywords) })
+				t_insert(self.lines, { size = size, text = line, block = #self.blocks, font = fontToUse, center = self.center, background = background, modLine = modLine, keywords = self:FindKeywords(line, nil, nil, keywords), lerpColour = lerpColour })
 			end
 		end
 	end
@@ -506,6 +506,7 @@ function TooltipClass:CalculateColumns(ttY, ttX, ttH, ttW, viewPort)
 				stackEntry.strikethrough = data.modLine.disabled
 			end
 			stackEntry.keywords = data.keywords
+			stackEntry.lerpColour = data.lerpColour
 			t_insert(drawStack, stackEntry)
 			y = y + data.size + 2
 
@@ -931,7 +932,29 @@ function TooltipClass:DrawNow(x, y, w, h, viewPort)
 			end
 
 			-- Draw text line
-			DrawString(unpack(line))
+			if line.lerpColour then
+				line[6] = StripEscapes(line[6])
+				local left, top, align, height, font = unpack(line, 1, 5)
+				local text = StripEscapes(line[6])
+				local start = line.lerpColour[1]
+				local end_ = line.lerpColour[2]
+				-- Draw in slices using a viewport for gradients
+				for i = 0, height - 1, 2 do
+					SetViewport(0, top + i, main.screenW, 2)
+					-- account for text spacing
+					local tUncap = ((i + 1) / height - 0.15) / 0.65
+					local t = math.max(0, math.min(1, tUncap))
+					local r = start[1] + (end_[1] - start[1]) * t
+					local g = start[2] + (end_[2] - start[2]) * t
+					local b = start[3] + (end_[3] - start[3]) * t
+					SetDrawColor(r / 255, g / 255, b / 255)
+					DrawString(left, -i, align, height, font, text)
+				end
+				SetDrawColor(1, 1, 1)
+				SetViewport()
+			else
+				DrawString(unpack(line))
+			end
 			if line.strikethrough then
 				local prevR, prevG, prevB, prevA = GetDrawColor()
 				local textW = DrawStringWidth(line[4], line[5], line[6])

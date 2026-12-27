@@ -3934,6 +3934,11 @@ function ItemsTabClass:FormatItemSource(text)
 			   :gsub("prophecy{([^}]+)}",colorCodes.PROPHECY.."%1"..colorCodes.SOURCE)
 end
 
+---@param tooltip Tooltip
+---@param item Item
+---@param slot any
+---@param dbMode any
+---@param maxWidth any
 function ItemsTabClass:AddItemTooltip(tooltip, item, slot, dbMode, maxWidth)
 	local fontSizeSmall = main.showFlavourText and 16 or 14
 	local fontSizeBig = main.showFlavourText and 18 or 16
@@ -4313,7 +4318,7 @@ function ItemsTabClass:AddItemTooltip(tooltip, item, slot, dbMode, maxWidth)
 						formattedModLine = itemLib.formatModLine(modLine, dbMode)
 					end
 					for _ = 1, variantCount do
-						tooltip:AddLine(fontSizeBig, formattedModLine, "FONTIN SC", bg, modLine)
+						tooltip:AddLine(fontSizeBig, formattedModLine, "FONTIN SC", bg, modLine, nil, { { 167, 180, 200 }, { 185, 156, 84 } })
 					end
 
 					if modLine.modList[1] and modLine.modList[1].name == "WildwoodEmpowermentsFromCharms" then
