@@ -1764,21 +1764,6 @@ function ImportTabClass:ImportItem(itemData, slotName)
 			end
 		end
 	end
-	-- Timeless jewels roll conquered notables from a hidden per-socket value. This is how GGG
-	-- breaks timeless jewel calculators. This is the real seed that is used for transforming the
-	-- tree, and how it is derived is hidden inside GGG's servers. Thus the only way we can get it
-	-- is by taking it from the API response.
-	if itemData.inventoryId == "PassiveJewels" and itemData.mods and itemData.mods.explicit then
-		for _, mod in ipairs(itemData.mods.explicit) do
-			local breakValue = mod.stats and mod.stats.local_unique_jewel_break_timeless_jewel_calculators
-			if breakValue then
-				local line = "The socket-seed is " .. breakValue .. " (Socket " .. self.build.latestTree.jewelSlots[itemData.x + 1] .. ")"
-				local modList, extra = modLib.parseMod(line)
-				t_insert(item.explicitModLines, { line = line, extra = extra, mods = modList or {} })
-			end
-		end
-	end
-
 	if itemData.grantedSkills then
 		for _, grantedSkillInfo in ipairs(itemData.grantedSkills) do
 			local level = grantedSkillInfo.values and #grantedSkillInfo.values > 0 and #grantedSkillInfo.values[1] > 0 and grantedSkillInfo.values[1][1] or "unknown"

@@ -1705,7 +1705,8 @@ function PassiveSpecClass:BuildAllDependsAndPaths()
 
 	-- Check all nodes for other nodes which depend on them (i.e. are only connected to the tree through that node)
 	self.switchableNodes = { }
-	local conquestOverrides = {}
+	-- Break value and placed desecrated overrides of each socket holding a timeless jewel
+	local conquests = {}
 	self.desecratedNodes = {}
 	for id, node in pairs(self.nodes) do
 		node.depends = wipeTable(node.depends)
@@ -1744,10 +1745,7 @@ function PassiveSpecClass:BuildAllDependsAndPaths()
 							end
 							if item.jewelData.conqueredBy then
 								node.conqueredBy = item.jewelData.conqueredBy
-								-- The socket-seed only applies in the socket it was imported from
-								if item.jewelData.timelessBreak and item.jewelData.timelessBreak.socket == nodeId then
-									node.conqueredSocket = nodeId
-								end
+								node.conqueredSocket = nodeId
 							end
 						end
 					end
@@ -1854,21 +1852,24 @@ function PassiveSpecClass:BuildAllDependsAndPaths()
 			if node.type == "Notable" then
 				local version = conquestVersionByConqueror[conqueredBy.conqueror.type]
 				local socketId = node.conqueredSocket
-				if version and socketId then
-					local item = self.build.itemsTab.items[self.jewels[socketId]]
-					local breakValue = item.jewelData.timelessBreak.value
-					if not conquestOverrides[socketId] then
+				local slotIndex = self.tree.jewelSlotIndex[socketId]
+				if version and slotIndex then
+					local conquest = conquests[socketId]
+					if not conquest then
+						local item = self.build.itemsTab.items[self.jewels[socketId]]
+						local breakValue = timelessJewel.BreakValue(conqueredBy.id, version, slotIndex)
 						local overrides = {}
 						for _, name in ipairs(item.jewelData.conqueredNotableOverrides or {}) do
 							t_insert(overrides, self.tree.legion.overridesByName[name])
 						end
-						conquestOverrides[socketId] = timelessJewel.PlaceOverrides(self.tree, self.tree.nodes[socketId], item.jewelRadiusIndex, overrides, breakValue, version)
+						conquest = { breakValue = breakValue, overrides = timelessJewel.PlaceOverrides(self.tree, self.tree.nodes[socketId], item.jewelRadiusIndex, overrides, breakValue, version) }
+						conquests[socketId] = conquest
 					end
-					local legionNode = conquestOverrides[socketId][node.id]
+					local legionNode = conquest.overrides[node.id]
 					if legionNode then
 						self.desecratedNodes[node.id] = node
 					else
-						legionNode = timelessJewel.ConquerNotable(node.id, breakValue, self.tree.legion.conquestPools[version])
+						legionNode = timelessJewel.ConquerNotable(node.id, conquest.breakValue, self.tree.legion.conquestPools[version])
 					end
 					self:ReplaceNode(node, legionNode)
 				end

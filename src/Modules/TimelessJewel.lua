@@ -47,12 +47,12 @@ local function nextUInt()
 	return a % 4294967296
 end
 
--- tinymt32_init_by_array with three keys
-local function seed(key1, key2, key3)
+-- tinymt32_init_by_array with up to five keys
+local function seed(keyCount, key1, key2, key3, key4, key5)
 	state[0], state[1], state[2], state[3] = 0, mat1, mat2, tmat
 	local r = initMix(bxor(state[0], state[1], state[3]), 1664525LL)
 	state[1] = state[1] + r
-	r = r + 3
+	r = r + keyCount
 	state[2] = state[2] + r
 	state[0] = r
 	local i = 1
@@ -60,7 +60,11 @@ local function seed(key1, key2, key3)
 		local i1, i2, i3 = (i + 1) % 4, (i + 2) % 4, (i + 3) % 4
 		r = initMix(bxor(state[i], state[i1], state[i3]), 1664525LL)
 		state[i1] = state[i1] + r
-		r = r + (j == 1 and key1 or j == 2 and key2 or j == 3 and key3 or 0) + i
+		local key = 0
+		if j <= keyCount then
+			key = j == 1 and key1 or j == 2 and key2 or j == 3 and key3 or j == 4 and key4 or key5
+		end
+		r = r + key + i
 		state[i2] = state[i2] + r
 		state[i] = r
 		i = i1
@@ -93,10 +97,20 @@ local function roll(n)
 	end
 end
 
+--- The hidden local_unique_jewel_break_timeless_jewel_calculators value that the game gives a timeless jewel in a socket.
+--- It is rolled in [-32768, 32767] from the jewel's seed and version and the socket, so the same seed differs per socket.
+---@param jewelSeed number @Seed shown on the jewel
+---@param version number @local_unique_jewel_alternate_tree_version
+---@param slotIndex number @0-based PassiveJewelSlots row of the socket, which is its index in the tree's jewelSlots
+function M.BreakValue(jewelSeed, version, slotIndex)
+	seed(5, jewelSeed, version, 1, slotIndex, 0)
+	return roll(65536) - 32768
+end
+
 ---@param pool table[] @Legion notables of the jewel's version with a spawn weight, in table order
----@param breakValue number @local_unique_jewel_break_timeless_jewel_calculators
+---@param breakValue number @See BreakValue
 function M.ConquerNotable(nodeId, breakValue, pool)
-	seed(nodeId, breakValue % 65536, 12345)
+	seed(3, nodeId, breakValue % 65536, 12345)
 	roll(101)
 	local pick
 	local totalWeight = 0
@@ -168,7 +182,7 @@ function M.PlaceOverrides(tree, socket, radiusIndex, overrides, breakValue, vers
 		end
 		acc = acc % 4294967296
 	end
-	seed(acc, breakValue % 65536, candidates[1] % 2 == 1 and candidates[count] or socket.id)
+	seed(3, acc, breakValue % 65536, candidates[1] % 2 == 1 and candidates[count] or socket.id)
 	local first = roll(count)
 	placed[candidates[first + 1]] = overrides[1]
 	if overrides[2] and count > 1 then
